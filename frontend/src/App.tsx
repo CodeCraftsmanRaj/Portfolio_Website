@@ -118,6 +118,7 @@ export function App() {
 
   // Boot sequence check (only show once per session)
   const [showBootScreen, setShowBootScreen] = useState(() => {
+    if (new URLSearchParams(window.location.search).get('entry') === 'workstation') return false;
     try {
       return !sessionStorage.getItem('devos_booted');
     } catch {

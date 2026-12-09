@@ -111,7 +111,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               {/* Linux User Identity Card */}
               <div data-reveal style={{ display: 'flex', alignItems: 'center', gap: '14px', padding: '14px', background: 'var(--surface-container-low)', border: '1px solid var(--outline-variant)', borderRadius: '8px' }}>
                 <img
-                  src="/Raj_Image_500.JPG"
+                  src={`${import.meta.env.BASE_URL}Raj_Image_500.JPG`}
                   alt="Raj Mathuria"
                   style={{ width: '52px', height: '52px', borderRadius: '50%', objectFit: 'cover', objectPosition: '50% 18%', border: '2px solid var(--primary)' }}
                 />
@@ -223,7 +223,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div style={{ gridColumn: 'span 5', borderLeft: '1px solid var(--outline-variant)', paddingLeft: '24px', display: 'flex', flexDirection: 'column', gap: '20px' }}>
               <div data-reveal className="hero-schematic-frame hover-lift" style={{ width: '100%', maxWidth: '340px', margin: '0 auto' }}>
                 <img
-                  src="/Raj_Image_500.JPG"
+                  src={`${import.meta.env.BASE_URL}Raj_Image_500.JPG`}
                   alt="Raj Mathuria profile portrait"
                   style={{ height: '240px' }}
                 />
@@ -282,7 +282,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         {/* Left: Schematic Frame */}
         <div data-reveal="scale" className="hero-schematic-frame hover-lift">
           <img
-            src="/Raj_Image_500.JPG"
+            src={`${import.meta.env.BASE_URL}Raj_Image_500.JPG`}
             alt="Raj Mathuria profile portrait"
           />
           <div className="hero-schematic-caption">

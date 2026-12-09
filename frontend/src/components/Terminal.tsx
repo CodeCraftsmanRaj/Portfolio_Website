@@ -40,7 +40,7 @@ export const Terminal: React.FC<TerminalProps> = ({
   useEffect(() => {
     let cancelled = false
 
-    fetch('/Raj_Image_500.txt')
+    fetch(`${import.meta.env.BASE_URL}Raj_Image_500.txt`)
       .then((response) => response.ok ? response.text() : '')
       .then((text) => {
         if (!cancelled) setAsciiPortrait(text)

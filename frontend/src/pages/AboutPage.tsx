@@ -20,7 +20,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ mode, onViewChange, onWind
           <div className="about-editorial-col">
             <div data-reveal="scale" className="about-portrait-card hover-lift">
               <img
-                src="/Raj_Image_500.JPG"
+                src={`${import.meta.env.BASE_URL}Raj_Image_500.JPG`}
                 alt="Raj Mathuria archival portrait"
               />
             </div>

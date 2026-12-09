@@ -20,11 +20,11 @@ export const ResumePage: React.FC<ResumePageProps> = ({ mode, onWindowClose }) =
             </p>
           </div>
           <div className="resume-actions">
-            <a className="btn-outline btn-press" href="/Raj_resume.pdf" target="_blank" rel="noopener noreferrer">
+            <a className="btn-outline btn-press" href={`${import.meta.env.BASE_URL}Raj_resume.pdf`} target="_blank" rel="noopener noreferrer">
               <span className="material-symbols-outlined" style={{ fontSize: 16 }}>open_in_new</span>
               <span>Open PDF</span>
             </a>
-            <a className="btn-primary btn-press" href="/Raj_resume.pdf" download="Raj-Kalpesh-Mathuria-Resume.pdf">
+            <a className="btn-primary btn-press" href={`${import.meta.env.BASE_URL}Raj_resume.pdf`} download="Raj-Kalpesh-Mathuria-Resume.pdf">
               <span className="material-symbols-outlined" style={{ fontSize: 16 }}>download</span>
               <span>Download</span>
             </a>
@@ -33,7 +33,7 @@ export const ResumePage: React.FC<ResumePageProps> = ({ mode, onWindowClose }) =
 
         <div className="resume-layout">
         <div className="resume-pdf-frame">
-          <iframe src="/Raj_resume.pdf" title="Raj Mathuria resume" />
+          <iframe src={`${import.meta.env.BASE_URL}Raj_resume.pdf`} title="Raj Mathuria resume" />
         </div>
         <aside className="resume-meta">
           <div>
