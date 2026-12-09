@@ -215,7 +215,7 @@
   right: 14px;
   border-radius: 50%;
   background-color: transparent;
-  box-shadow: 0 0 0 0 rgba(58, 134, 255, 0.35);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--secondary) 35%, transparent);
   transition: all 0.2s ease;
   opacity: 0;
 }
@@ -231,7 +231,7 @@
 
 .sidebar-nav-item.is-open::after {
   background-color: var(--secondary);
-  box-shadow: 0 0 0 4px rgba(58, 134, 255, 0.18);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--secondary) 22%, transparent);
   opacity: 1;
 }
 
@@ -304,7 +304,7 @@
 
 .terminal-dock.is-open {
   border-top-color: color-mix(in srgb, var(--secondary) 75%, var(--on-surface) 25%);
-  box-shadow: 0 -14px 32px rgba(27, 83, 210, 0.18);
+  box-shadow: 0 -14px 32px color-mix(in srgb, var(--secondary) 24%, transparent);
 }
 
 .terminal-dock.collapsed {
@@ -674,4 +674,24 @@
 
 .terminal-dock:hover .terminal-resize-handle::after {
   opacity: 1;
+}
+
+/* RM-1 Workstation Atmospheric Grid & Glow (matched to main 3D site) */
+.theme-workstation .main-canvas {
+  background-color: var(--surface);
+  background-image:
+    repeating-linear-gradient(90deg, rgba(210, 182, 255, 0.055) 0 1px, transparent 1px 56px),
+    repeating-linear-gradient(0deg, rgba(210, 182, 255, 0.055) 0 1px, transparent 1px 56px),
+    radial-gradient(ellipse at 89% 22%, rgba(154, 40, 121, 0.28) 0%, rgba(87, 29, 96, 0.14) 36%, transparent 68%),
+    radial-gradient(ellipse at 25% 18%, rgba(57, 43, 112, 0.32), transparent 62%);
+  background-attachment: local;
+}
+
+.theme-blue .main-canvas {
+  background-color: var(--surface);
+  background-image:
+    repeating-linear-gradient(90deg, rgba(134, 220, 250, 0.05) 0 1px, transparent 1px 56px),
+    repeating-linear-gradient(0deg, rgba(134, 220, 250, 0.05) 0 1px, transparent 1px 56px),
+    radial-gradient(circle at 50% 25%, rgba(16, 27, 48, 0.72) 0%, transparent 72%);
+  background-attachment: local;
 }

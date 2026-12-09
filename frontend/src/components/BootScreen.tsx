@@ -93,8 +93,8 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
       style={{
         position: 'fixed',
         inset: 0,
-        backgroundColor: '#0c0c0b',
-        color: '#fcf9f4',
+        backgroundColor: '#0b0e17',
+        color: '#f3edf9',
         zIndex: 9999,
         display: 'flex',
         flexDirection: 'column',
@@ -112,18 +112,18 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
       {mode === 'LINUX' && (
         <div style={{ width: '90%', maxWidth: '780px', textAlign: 'left' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}>
-            <span style={{ color: '#a6392b', fontSize: '20px' }}>🐧</span>
-            <span style={{ fontSize: '13px', letterSpacing: '0.08em', color: '#7c766e' }}>
+            <span style={{ color: '#c9a6ff', fontSize: '20px' }}>🐧</span>
+            <span style={{ fontSize: '13px', letterSpacing: '0.08em', color: '#b0a8c1' }}>
               DEVOS_KERNEL_BOOT :: INIT_STAGE_3
             </span>
           </div>
-          <div style={{ fontSize: '12px', lineHeight: '1.7', color: '#cdc5bc' }}>
+          <div style={{ fontSize: '12px', lineHeight: '1.7', color: '#d8cde8' }}>
             {linuxLines.map((line, idx) => (
               <div key={idx} style={{ opacity: idx === linuxLines.length - 1 ? 1 : 0.85 }}>
                 {line.includes('[  OK  ]') ? (
                   <>
-                    <span style={{ color: '#7c766e' }}>{line.slice(0, 14)}</span>
-                    <span style={{ color: '#4e9a06', fontWeight: 600 }}>[  OK  ]</span>
+                    <span style={{ color: '#b0a8c1' }}>{line.slice(0, 14)}</span>
+                    <span style={{ color: '#86dcfa', fontWeight: 600 }}>[  OK  ]</span>
                     <span>{line.slice(22)}</span>
                   </>
                 ) : (
@@ -136,7 +136,7 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
                 display: 'inline-block',
                 width: '8px',
                 height: '14px',
-                backgroundColor: '#a6392b',
+                backgroundColor: '#c9a6ff',
                 marginLeft: '4px',
                 verticalAlign: 'middle',
                 animation: 'blink-cursor 0.8s infinite',
@@ -151,10 +151,10 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '32px' }}>
           {/* Windows 4-Square Logo */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 22px)', gap: '4px' }}>
-            <div style={{ width: '22px', height: '22px', backgroundColor: '#a6392b' }} />
-            <div style={{ width: '22px', height: '22px', backgroundColor: '#a6392b' }} />
-            <div style={{ width: '22px', height: '22px', backgroundColor: '#a6392b' }} />
-            <div style={{ width: '22px', height: '22px', backgroundColor: '#a6392b' }} />
+            <div style={{ width: '22px', height: '22px', backgroundColor: '#c9a6ff' }} />
+            <div style={{ width: '22px', height: '22px', backgroundColor: '#c9a6ff' }} />
+            <div style={{ width: '22px', height: '22px', backgroundColor: '#c9a6ff' }} />
+            <div style={{ width: '22px', height: '22px', backgroundColor: '#c9a6ff' }} />
           </div>
 
           {/* Windows Ring Spinner */}
@@ -162,18 +162,18 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
             style={{
               width: '36px',
               height: '36px',
-              border: '3px solid rgba(252, 249, 244, 0.1)',
-              borderTopColor: '#fcf9f4',
+              border: '3px solid rgba(201, 166, 255, 0.16)',
+              borderTopColor: '#f3edf9',
               borderRadius: '50%',
               animation: 'win-spinner-rotate 1s linear infinite',
             }}
           />
 
           <div style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '14px', letterSpacing: '0.04em', color: '#fcf9f4' }}>
+            <div style={{ fontSize: '14px', letterSpacing: '0.04em', color: '#f3edf9' }}>
               Starting Developer Environment
             </div>
-            <div style={{ fontSize: '11px', color: '#7c766e', marginTop: '6px', fontFamily: 'var(--font-mono)' }}>
+            <div style={{ fontSize: '11px', color: '#b0a8c1', marginTop: '6px', fontFamily: 'var(--font-mono)' }}>
               Loading portfolio dependencies... {progress}%
             </div>
           </div>
@@ -184,7 +184,7 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
       {(mode === 'MAC' || mode === 'IOS') && (
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '36px' }}>
           {/* Minimalist Apple-style Monogram */}
-          <div style={{ fontSize: '48px', color: '#fcf9f4', opacity: 0.9 }}>
+          <div style={{ fontSize: '48px', color: '#f3edf9', opacity: 0.9 }}>
             
           </div>
 
@@ -193,7 +193,7 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
             style={{
               width: '180px',
               height: '5px',
-              backgroundColor: '#262624',
+              backgroundColor: '#211a32',
               borderRadius: '3px',
               overflow: 'hidden',
             }}
@@ -202,14 +202,14 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
               style={{
                 width: `${progress}%`,
                 height: '100%',
-                backgroundColor: '#fcf9f4',
+                backgroundColor: '#f3edf9',
                 borderRadius: '3px',
                 transition: 'width 0.15s linear',
               }}
             />
           </div>
           {mode === 'IOS' && (
-            <div style={{ fontSize: '11px', color: '#7c766e', letterSpacing: '0.06em' }}>
+            <div style={{ fontSize: '11px', color: '#b0a8c1', letterSpacing: '0.06em' }}>
               iOS 18 Developer Edition
             </div>
           )}
@@ -219,23 +219,23 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
       {/* Android Boot Screen */}
       {mode === 'ANDROID' && (
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '28px' }}>
-          <div style={{ fontSize: '46px', color: '#4ade80' }}>
+          <div style={{ fontSize: '46px', color: '#86dcfa' }}>
             🤖
           </div>
 
           {/* Android Circular Pulsing Dots */}
           <div style={{ display: 'flex', gap: '8px' }}>
-            <div style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: '#4ade80', opacity: progress > 25 ? 1 : 0.3 }} />
-            <div style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: '#4ade80', opacity: progress > 50 ? 1 : 0.3 }} />
-            <div style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: '#4ade80', opacity: progress > 75 ? 1 : 0.3 }} />
-            <div style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: '#4ade80', opacity: progress >= 100 ? 1 : 0.3 }} />
+            <div style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: '#86dcfa', opacity: progress > 25 ? 1 : 0.3 }} />
+            <div style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: '#86dcfa', opacity: progress > 50 ? 1 : 0.3 }} />
+            <div style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: '#86dcfa', opacity: progress > 75 ? 1 : 0.3 }} />
+            <div style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: '#86dcfa', opacity: progress >= 100 ? 1 : 0.3 }} />
           </div>
 
           <div style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '13px', fontWeight: 600, letterSpacing: '0.05em', color: '#fcf9f4' }}>
+            <div style={{ fontSize: '13px', fontWeight: 600, letterSpacing: '0.05em', color: '#f3edf9' }}>
               DevOS for Android
             </div>
-            <div style={{ fontSize: '10px', color: '#7c766e', marginTop: '6px', fontFamily: 'var(--font-mono)' }}>
+            <div style={{ fontSize: '10px', color: '#b0a8c1', marginTop: '6px', fontFamily: 'var(--font-mono)' }}>
               Initializing ART runtime... {progress}%
             </div>
           </div>
@@ -250,8 +250,8 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
           bottom: '24px',
           right: '24px',
           background: 'none',
-          border: '1px solid rgba(252, 249, 244, 0.2)',
-          color: '#7c766e',
+          border: '1px solid rgba(201, 166, 255, 0.3)',
+          color: '#b0a8c1',
           fontSize: '11px',
           fontFamily: 'var(--font-mono)',
           padding: '6px 12px',
@@ -260,12 +260,12 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
           transition: 'all 0.15s ease',
         }}
         onMouseEnter={(e) => {
-          e.currentTarget.style.color = '#fcf9f4';
-          e.currentTarget.style.borderColor = '#fcf9f4';
+          e.currentTarget.style.color = '#f3edf9';
+          e.currentTarget.style.borderColor = '#f3edf9';
         }}
         onMouseLeave={(e) => {
-          e.currentTarget.style.color = '#7c766e';
-          e.currentTarget.style.borderColor = 'rgba(252, 249, 244, 0.2)';
+          e.currentTarget.style.color = '#b0a8c1';
+          e.currentTarget.style.borderColor = 'rgba(201, 166, 255, 0.3)';
         }}
       >
         Skip [Esc]

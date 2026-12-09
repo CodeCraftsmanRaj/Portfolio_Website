@@ -1,109 +1,142 @@
-/* Base Design System - Litho Developer (Digital Letterpress) */
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap');
+/* Base Design System - RM-1 Workstation (Matched to Main 3D Portfolio) */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
-:root {
-  /* Surface colors */
-  --surface: #fcf9f4;
-  --surface-dim: #dcdad5;
-  --surface-bright: #fcf9f4;
-  --surface-container-lowest: #ffffff;
-  --surface-container-low: #f6f3ee;
-  --surface-container: #f0ede9;
-  --surface-container-high: #ebe8e3;
-  --surface-container-highest: #e5e2dd;
-  --surface-variant: #e5e2dd;
-  
+:root,
+.theme-workstation {
+  /* RM-1 Workstation Dark Surfaces */
+  --surface: #0b0e17;
+  --surface-dim: #090c17;
+  --surface-bright: #171425;
+  --surface-container-lowest: #141123;
+  --surface-container-low: #171425;
+  --surface-container: #1c172c;
+  --surface-container-high: #211a32;
+  --surface-container-highest: #2a2240;
+  --surface-variant: #211b32;
+
   /* Ink & Text */
-  --on-surface: #1c1c19;
-  --on-surface-variant: #4b463f;
-  --primary: #1c1c19;
-  --on-primary: #ffffff;
-  --primary-container: #1d1b18;
-  --on-primary-container: #87837f;
-  
-  /* Crimson Accent */
-  --secondary: #a6392b;
-  --secondary-deep: #8b261a;
-  --on-secondary: #ffffff;
-  --secondary-container: #ff7c68;
-  --on-secondary-container: #73140b;
-  
+  --on-surface: #f3edf9;
+  --on-surface-variant: #b0a8c1;
+  --primary: #dbc4ff;
+  --on-primary: #1b102b;
+  --primary-container: #211a32;
+  --on-primary-container: #f3edf9;
+
+  /* Brand Lavender & Cyan Accents */
+  --secondary: #c9a6ff;
+  --secondary-deep: #9f7aea;
+  --on-secondary: #1b102b;
+  --secondary-container: rgba(201, 166, 255, 0.16);
+  --on-secondary-container: #f3edf9;
+  --cyan: #86dcfa;
+
   /* Dividers & Outlines */
-  --outline: #7c766e;
-  --outline-variant: #cdc5bc;
-  --line: #cdc5bc;
-  
+  --outline: #71627f;
+  --outline-variant: #565066;
+  --line: #565066;
+
+  /* Legacy aliases used in overlays */
+  --surface-litho: #171425;
+  --outline-litho: #565066;
+  --primary-litho: #c9a6ff;
+  --surface-overlay: #171425;
+  --on-surface-dark: #f3edf9;
+
   /* Terminal & Dark Surface */
-  --tertiary: #000000;
-  --tertiary-container: #1e1b17;
-  --on-tertiary-container: #88837d;
-  --terminal-bg: #1e1b17;
-  --terminal-light-bg: #f2eee7;
-  --terminal-text: #fcf9f4;
-  --terminal-header: #292521;
-  --terminal-muted: #a8a29e;
-  --terminal-error: #ff7c68;
-  --green: #4ade80;
-  --linux-orange: #e95420;
-  
-  /* Typography */
-  --font-serif: "Source Serif 4", Georgia, serif;
-  --font-mono: "JetBrains Mono", Menlo, Consolas, monospace;
+  --tertiary: #090c17;
+  --tertiary-container: #12101e;
+  --on-tertiary-container: #b0a8c1;
+  --terminal-bg: #0d0b17;
+  --terminal-light-bg: #171425;
+  --terminal-text: #f3edf9;
+  --terminal-header: #1c172c;
+  --terminal-muted: #b0a8c1;
+  --terminal-error: #ff7c98;
+  --green: #86dcfa;
+  --linux-orange: #c9a6ff;
+
+  /* Typography (matched to Space Grotesk + IBM Plex Mono) */
+  --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
 }
 
 .theme-blue {
-  --surface: #ebf3fc;
-  --surface-dim: #d5e3f3;
-  --surface-bright: #ffffff;
-  --surface-container-lowest: #ffffff;
-  --surface-container-low: #f5f9fe;
-  --surface-container: #e5eef9;
-  --surface-container-high: #dce9f7;
-  --surface-container-highest: #cfe0f2;
-  --surface-variant: #dce9f7;
-  --on-surface: #1c2434;
-  --on-surface-variant: #637381;
-  --primary: #3a86ff;
-  --primary-container: #1f6fe5;
-  --secondary: #2563c7;
-  --secondary-deep: #174b9d;
-  --outline: #7b9bc0;
-  --outline-variant: #b8cde4;
-  --line: #b8cde4;
-  --terminal-light-bg: #edf5fd;
-  --terminal-bg: #10233f;
-  --terminal-text: #edf5fd;
-  --terminal-header: #17345b;
-  --terminal-muted: #9fb8d5;
-  --terminal-error: #ff9f9f;
-  --linux-orange: #3a86ff;
+  /* Cyan Grid Dark Variant (matched to #inside circuit view) */
+  --surface: #070b14;
+  --surface-dim: #050810;
+  --surface-bright: #101b30;
+  --surface-container-lowest: #0b1220;
+  --surface-container-low: #0f182a;
+  --surface-container: #131f36;
+  --surface-container-high: #182742;
+  --surface-container-highest: #1f3152;
+  --surface-variant: #16233b;
+  --on-surface: #eef6ff;
+  --on-surface-variant: #9db4d0;
+  --primary: #86dcfa;
+  --on-primary: #07131e;
+  --primary-container: #16233b;
+  --on-primary-container: #eef6ff;
+  --secondary: #86dcfa;
+  --secondary-deep: #4fb8e0;
+  --on-secondary: #07131e;
+  --secondary-container: rgba(134, 220, 250, 0.16);
+  --on-secondary-container: #eef6ff;
+  --outline: #516a8c;
+  --outline-variant: #2c415e;
+  --line: #2c415e;
+  --surface-litho: #0f182a;
+  --outline-litho: #2c415e;
+  --primary-litho: #86dcfa;
+  --surface-overlay: #0f182a;
+  --on-surface-dark: #eef6ff;
+  --terminal-light-bg: #101b30;
+  --terminal-bg: #080e1a;
+  --terminal-text: #eef6ff;
+  --terminal-header: #132038;
+  --terminal-muted: #9db4d0;
+  --terminal-error: #ff8ea3;
+  --linux-orange: #86dcfa;
 }
 
-.theme-netflix {
-  --surface: #f7f7f7;
-  --surface-dim: #d8d8d8;
-  --surface-bright: #ffffff;
-  --surface-container-lowest: #ffffff;
-  --surface-container-low: #f0f0f0;
-  --surface-container: #e5e5e5;
-  --surface-container-high: #dedede;
-  --surface-container-highest: #d0d0d0;
-  --surface-variant: #dedede;
-  --on-surface: #171717;
-  --on-surface-variant: #5f6368;
-  --primary: #171717;
-  --primary-container: #252525;
-  --secondary: #e50914;
-  --secondary-deep: #b20710;
-  --outline: #737373;
-  --outline-variant: #c9c9c9;
-  --line: #c9c9c9;
-  --linux-orange: #e50914;
-  --terminal-bg: #141414;
-  --terminal-text: #f7f7f7;
-  --terminal-header: #242424;
-  --terminal-muted: #a3a3a3;
-  --terminal-error: #ff5360;
+.theme-paper {
+  /* Studio Paper Light Variant (matched to main site --paper #e3e1db) */
+  --surface: #e3e1db;
+  --surface-dim: #d6d3cb;
+  --surface-bright: #efedf1;
+  --surface-container-lowest: #f5f3ee;
+  --surface-container-low: #edeae4;
+  --surface-container: #e7e4de;
+  --surface-container-high: #ede8f3;
+  --surface-container-highest: #dfd8eb;
+  --surface-variant: #e5e1ea;
+  --on-surface: #24272a;
+  --on-surface-variant: #5c6064;
+  --primary: #442472;
+  --on-primary: #f5f0fb;
+  --primary-container: #ede8f3;
+  --on-primary-container: #24272a;
+  --secondary: #683fa3;
+  --secondary-deep: #442472;
+  --on-secondary: #ffffff;
+  --secondary-container: rgba(104, 63, 163, 0.14);
+  --on-secondary-container: #2d144f;
+  --outline: #7d8084;
+  --outline-variant: #bfb9c8;
+  --line: #bfb9c8;
+  --surface-litho: #edeae4;
+  --outline-litho: #bfb9c8;
+  --primary-litho: #683fa3;
+  --surface-overlay: #171425;
+  --on-surface-dark: #f3edf9;
+  --linux-orange: #683fa3;
+  --terminal-bg: #171425;
+  --terminal-light-bg: #ede8f3;
+  --terminal-text: #f3edf9;
+  --terminal-header: #211a32;
+  --terminal-muted: #b0a8c1;
+  --terminal-error: #ff7c98;
 }
 
 *, *::before, *::after {
@@ -116,12 +149,13 @@ html, body, #root {
   height: 100%;
   width: 100%;
   overflow: hidden;
+  background-color: var(--surface);
 }
 
 body {
   background-color: var(--surface);
   color: var(--on-surface);
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -150,7 +184,7 @@ body {
 
 ::selection {
   background-color: var(--secondary);
-  color: var(--surface);
+  color: var(--on-secondary);
 }
 
 /* Material Symbols alignment helper */
@@ -174,19 +208,20 @@ body {
   font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
 }
 
-/* Scrollbars */
+/* Scrollbars (matched to main site) */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--surface);
+  background: var(--surface-container-low);
   border-left: 1px solid var(--outline-variant);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--on-surface);
+  background: var(--outline);
+  border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {

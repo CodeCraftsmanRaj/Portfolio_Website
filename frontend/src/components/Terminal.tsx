@@ -153,7 +153,7 @@ export const Terminal: React.FC<TerminalProps> = ({
 `  ,g$$P"     """Y$$.".        Uptime: 14 days, 3 hours\n` +
 ` ,$$P'              \`$$$.     Packages: 2405 (dpkg)\n` +
 `',$$P       ,ggs.     \`$$b:   Shell: bash 5.1.16\n` +
-`\`d$$'     ,$P"'   .    $$$    Theme: Warm Newsprint [GTK3]\n` +
+`\`d$$'     ,$P"'   .    $$$    Theme: RM-1 Workstation [Hyprland]\n` +
 ` $$P      d$'     ,    $$P    Icons: Material Symbols [GTK3]\n` +
 ` $$:      $$.   -    ,d$$'    Terminal: dev-term\n` +
 ` $$;      Y$b._   _,d$P'      Font: JetBrains Mono\n` +
@@ -274,7 +274,7 @@ export const Terminal: React.FC<TerminalProps> = ({
 `  ,g$$P"     """Y$$.".        Uptime: 14 days, 3 hours\n` +
 ` ,$$P'              \`$$$.     Packages: 2405 (dpkg)\n` +
 `',$$P       ,ggs.     \`$$b:   Shell: bash 5.1.16\n` +
-`\`d$$'     ,$P"'   .    $$$    Theme: Warm Newsprint [GTK3]\n` +
+`\`d$$'     ,$P"'   .    $$$    Theme: RM-1 Workstation [Hyprland]\n` +
 ` $$P      d$'     ,    $$P    Icons: Material Symbols [GTK3]\n` +
 ` $$:      $$.   -    ,d$$'    Terminal: dev-term\n` +
 ` $$;      Y$b._   _,d$P'      Font: JetBrains Mono\n` +

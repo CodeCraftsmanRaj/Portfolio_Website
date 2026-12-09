@@ -206,7 +206,7 @@
   border-radius: inherit;
   background: radial-gradient(
     circle 100px at var(--mouse-x, -999px) var(--mouse-y, -999px),
-    rgba(166, 57, 43, 0.08),
+    color-mix(in srgb, var(--secondary) 14%, transparent),
     transparent 70%
   );
   transition: opacity 0.2s ease;
@@ -219,7 +219,7 @@
 .activities-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(28, 28, 25, 0.65);
+  background: rgba(11, 14, 23, 0.72);
   backdrop-filter: blur(8px);
   z-index: 99;
   display: flex;
@@ -413,7 +413,7 @@
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto;
   gap: 8px;
-  border: 1px solid rgba(252, 249, 244, 0.16);
+  border: 1px solid rgba(201, 166, 255, 0.22);
   opacity: 0.28;
   filter: grayscale(1) contrast(1.15);
   pointer-events: none;
@@ -436,7 +436,7 @@
   max-height: 30vh;
   margin: 0;
   overflow: hidden;
-  color: #fcf9f4;
+  color: var(--on-surface, #f3edf9);
   font-family: var(--font-mono, monospace);
   font-size: 2px;
   line-height: 0.95;
@@ -445,7 +445,7 @@
 
 .boot-ascii-panel span {
   padding: 0 8px 6px;
-  color: #7c766e;
+  color: var(--on-surface-variant, #b0a8c1);
   font-family: var(--font-mono, monospace);
   font-size: 10px;
 }
@@ -492,7 +492,7 @@
 
 .hover-lift:hover {
   transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(28, 28, 25, 0.08);
+  box-shadow: 0 6px 16px rgba(5, 3, 14, 0.35);
 }
 
 /* Press Feedback */

@@ -100,17 +100,24 @@ export function App() {
   }, [mode, isMobile]);
 
   const [theme, setTheme] = useState<ThemeName>(() => {
-    try {
-      return (localStorage.getItem('portfolio-theme') as ThemeName) || 'blue';
-    } catch {
-      return 'blue';
+    if (new URLSearchParams(window.location.search).get('entry') === 'workstation') {
+      return 'workstation';
     }
+    try {
+      const saved = localStorage.getItem('portfolio-theme-v2') as ThemeName;
+      if (saved && ['workstation', 'blue', 'paper'].includes(saved)) {
+        return saved;
+      }
+    } catch {
+      // fallback
+    }
+    return 'workstation';
   });
 
   const handleThemeChange = (nextTheme: ThemeName) => {
     setTheme(nextTheme);
     try {
-      localStorage.setItem('portfolio-theme', nextTheme);
+      localStorage.setItem('portfolio-theme-v2', nextTheme);
     } catch {
       // Theme still applies for this session when storage is unavailable.
     }

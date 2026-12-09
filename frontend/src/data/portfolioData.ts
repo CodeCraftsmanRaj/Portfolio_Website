@@ -1,7 +1,7 @@
 import portfolioContent from './portfolioContent.json'
 
 export type OsMode = 'LINUX' | 'WIN' | 'MAC' | 'ANDROID' | 'IOS'
-export type ThemeName = 'blue' | 'netflix' | 'paper'
+export type ThemeName = 'workstation' | 'blue' | 'paper'
 
 export const themes = portfolioContent.themes as Array<{ id: ThemeName; label: string; swatch: string }>
 

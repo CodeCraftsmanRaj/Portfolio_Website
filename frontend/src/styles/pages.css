@@ -281,7 +281,8 @@
 
 .hero-status-box .badge-online {
   background-color: var(--secondary);
-  color: #ffffff;
+  color: var(--on-secondary);
+  border-radius: 4px;
   padding: 2px 8px;
   font-weight: 600;
   font-size: 12px;
@@ -871,7 +872,7 @@
   color: var(--secondary);
   font-weight: 600;
   position: relative;
-  background-image: repeating-linear-gradient(45deg, #1c1c19 25%, transparent 25%, transparent 75%, #1c1c19 75%, #1c1c19), repeating-linear-gradient(45deg, #1c1c19 25%, #fcf9f4 25%, #fcf9f4 75%, #1c1c19 75%, #1c1c19);
+  background-image: repeating-linear-gradient(45deg, color-mix(in srgb, var(--secondary) 12%, transparent) 0 12px, transparent 12px 24px);
   background-position: 0 0, 10px 10px;
   background-size: 20px 20px;
 }

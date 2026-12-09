@@ -63,7 +63,8 @@
   justify-content: center;
   gap: 8px;
   background-color: var(--primary);
-  color: var(--surface);
+  color: var(--on-primary);
+  border-radius: 6px;
   padding: 10px 20px;
   font-family: var(--font-mono);
   font-size: 13px;
@@ -75,9 +76,9 @@
 }
 
 .btn-primary:hover {
-  background-color: var(--secondary);
+  background-color: color-mix(in srgb, var(--primary) 75%, #ffffff);
   border-color: var(--secondary);
-  color: var(--surface);
+  color: var(--on-primary);
 }
 
 .btn-outline {
@@ -93,13 +94,15 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  border: 1px solid var(--on-surface);
+  border: 1px solid color-mix(in srgb, var(--secondary) 48%, transparent);
+  border-radius: 6px;
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .btn-outline:hover {
-  background-color: var(--on-surface);
-  color: var(--surface);
+  background-color: color-mix(in srgb, var(--secondary) 16%, transparent);
+  border-color: var(--secondary);
+  color: var(--secondary);
 }
 
 /* OS Switcher Pill */
@@ -129,27 +132,29 @@
 
 .os-switcher-pill button.active {
   background-color: var(--primary);
-  color: var(--surface);
+  color: var(--on-primary);
+  border-radius: 6px;
 }
 
 .os-switcher-pill.mode-win button.active {
   background-color: var(--secondary);
-  color: var(--surface);
+  color: var(--on-secondary);
 }
 
 .os-switcher-pill.mode-linux button.active {
   background-color: var(--primary);
-  color: var(--surface);
+  color: var(--on-primary);
+  border-radius: 6px;
 }
 
 .os-switcher-pill.mode-android button.active {
   background-color: var(--secondary);
-  color: var(--surface);
+  color: var(--on-secondary);
 }
 
 .os-switcher-pill.mode-ios button.active {
   background-color: var(--secondary);
-  color: var(--surface);
+  color: var(--on-secondary);
 }
 
 /* Window Frames */
@@ -160,7 +165,8 @@
   min-height: min-content;
   background-color: var(--surface-container-lowest);
   border: 1px solid var(--outline-variant);
-  box-shadow: 0 0 0 1px rgba(28, 28, 25, 0.05);
+  box-shadow: 0 10px 32px rgba(5, 3, 14, 0.35), 0 0 0 1px color-mix(in srgb, var(--secondary) 14%, transparent);
+  border-radius: 8px;
   position: relative;
   width: 100%;
   transition: box-shadow 0.2s ease, transform 0.2s ease;
@@ -315,7 +321,7 @@
 
 .win-btn.close:hover {
   background-color: var(--secondary);
-  color: #ffffff;
+  color: var(--on-secondary);
 }
 
 .linux-window-controls {
@@ -328,7 +334,7 @@
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: #4a4a4a;
+  background: var(--surface-container-highest);
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -339,7 +345,7 @@
 }
 
 .linux-dot-btn.close {
-  background: #e95420;
+  background: var(--secondary);
 }
 
 .linux-dot-btn:hover {

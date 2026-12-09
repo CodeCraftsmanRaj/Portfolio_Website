@@ -68,7 +68,7 @@
   height: 40px;
   border-radius: 8px;
   background: var(--primary);
-  color: var(--surface);
+  color: var(--on-primary);
   border: 1px solid var(--outline-variant);
   font-size: 14px;
   font-weight: 700;
