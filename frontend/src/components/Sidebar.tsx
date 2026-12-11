@@ -64,7 +64,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       {/* Profile Header */}
       <div className="sidebar-profile">
         <div className="sidebar-avatar-row">
-          <div className="sidebar-avatar" title="Root Administrator">
+          <div className="sidebar-avatar" aria-hidden="true">
             <span>RM</span>
           </div>
           <div className="sidebar-user-info">
@@ -78,8 +78,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
           className="sidebar-action-btn btn-press"
           onClick={() => handleItemClick('contact')}
         >
-          <span>New Instance</span>
-          <span className="material-symbols-outlined" style={{ fontSize: 16 }}>arrow_forward</span>
+          <span>Contact</span>
+          <span className="material-symbols-outlined" aria-hidden="true" style={{ fontSize: 16 }}>arrow_forward</span>
         </button>
       </div>
 
@@ -99,7 +99,9 @@ export const Sidebar: React.FC<SidebarProps> = ({
               data-label={item.sidebarLabel}
               className={`sidebar-nav-item dock-${item.id} ${isActive ? 'active' : ''} ${isOpen ? 'is-open' : ''} ${isBouncing ? 'dock-bouncing' : ''}`}
               onClick={() => handleItemClick(item.id)}
-              title={`${item.sidebarLabel}${isOpen ? ' • open' : ''}`}
+              title={item.label}
+              aria-label={item.label}
+              aria-current={isActive ? 'page' : undefined}
             >
               <span
                 className={`material-symbols-outlined ${isActive ? 'filled' : ''}`}
@@ -112,27 +114,6 @@ export const Sidebar: React.FC<SidebarProps> = ({
         })}
       </nav>
 
-      {/* Sidebar Footer */}
-      <div className="sidebar-footer">
-        <button
-          type="button"
-          data-label="Trash"
-          className="sidebar-footer-item"
-          onClick={() => handleItemClick('home')}
-        >
-          <span className="material-symbols-outlined" style={{ fontSize: 18 }}>delete</span>
-          <span>Trash</span>
-        </button>
-        <button
-          type="button"
-          data-label="Settings"
-          className="sidebar-footer-item"
-          onClick={() => handleItemClick('skills')}
-        >
-          <span className="material-symbols-outlined" style={{ fontSize: 18 }}>settings</span>
-          <span>Settings</span>
-        </button>
-      </div>
     </aside>
   </>
   );

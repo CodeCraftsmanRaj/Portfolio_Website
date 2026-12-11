@@ -1,142 +1,153 @@
-/* Base Design System - RM-1 Workstation (Matched to Main 3D Portfolio) */
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+/* Base design system: matches the RM-1 workstation ("night studio": matte neutrals, warm white type, no accent hue). */
 
 :root,
 .theme-workstation {
-  /* RM-1 Workstation Dark Surfaces */
-  --surface: #0b0e17;
-  --surface-dim: #090c17;
-  --surface-bright: #171425;
-  --surface-container-lowest: #141123;
-  --surface-container-low: #171425;
-  --surface-container: #1c172c;
-  --surface-container-high: #211a32;
-  --surface-container-highest: #2a2240;
-  --surface-variant: #211b32;
+  --surface: #111111;
+  --surface-dim: #0d0d0d;
+  --surface-bright: #1d1d1d;
+  --surface-container-lowest: #141414;
+  --surface-container-low: #171717;
+  --surface-container: #1b1b1b;
+  --surface-container-high: #212121;
+  --surface-container-highest: #2a2a2a;
+  --surface-variant: #1f1f1f;
 
-  /* Ink & Text */
-  --on-surface: #f3edf9;
-  --on-surface-variant: #b0a8c1;
-  --primary: #dbc4ff;
-  --on-primary: #1b102b;
-  --primary-container: #211a32;
-  --on-primary-container: #f3edf9;
+  --on-surface: #ece8e0;
+  --on-surface-variant: #a9a59d;
+  --primary: #ece8e0;
+  --on-primary: #111111;
+  --primary-container: #232323;
+  --on-primary-container: #ece8e0;
 
-  /* Brand Lavender & Cyan Accents */
-  --secondary: #c9a6ff;
-  --secondary-deep: #9f7aea;
-  --on-secondary: #1b102b;
-  --secondary-container: rgba(201, 166, 255, 0.16);
-  --on-secondary-container: #f3edf9;
-  --cyan: #86dcfa;
+  --secondary: #d8d3c9;
+  --secondary-deep: #ece8e0;
+  --on-secondary: #111111;
+  --secondary-container: rgba(236, 232, 224, 0.08);
+  --on-secondary-container: #ece8e0;
+  --cyan: #b9b4aa;
 
-  /* Dividers & Outlines */
-  --outline: #71627f;
-  --outline-variant: #565066;
-  --line: #565066;
+  --outline: #5a5856;
+  --outline-variant: #2e2e2e;
+  --line: #2e2e2e;
 
-  /* Legacy aliases used in overlays */
-  --surface-litho: #171425;
-  --outline-litho: #565066;
-  --primary-litho: #c9a6ff;
-  --surface-overlay: #171425;
-  --on-surface-dark: #f3edf9;
+  --surface-litho: #171717;
+  --outline-litho: #2e2e2e;
+  --primary-litho: #ece8e0;
+  --surface-overlay: #171717;
+  --on-surface-dark: #ece8e0;
 
-  /* Terminal & Dark Surface */
-  --tertiary: #090c17;
-  --tertiary-container: #12101e;
-  --on-tertiary-container: #b0a8c1;
-  --terminal-bg: #0d0b17;
-  --terminal-light-bg: #171425;
-  --terminal-text: #f3edf9;
-  --terminal-header: #1c172c;
-  --terminal-muted: #b0a8c1;
-  --terminal-error: #ff7c98;
-  --green: #86dcfa;
-  --linux-orange: #c9a6ff;
+  --tertiary: #0d0d0d;
+  --tertiary-container: #151515;
+  --on-tertiary-container: #a9a59d;
+  --terminal-bg: #0f0f0f;
+  --terminal-light-bg: #1b1b1b;
+  --terminal-text: #ece8e0;
+  --terminal-header: #181818;
+  --terminal-muted: #8d8a84;
+  --terminal-error: #e08b7a;
+  --green: #b9b4aa;
+  --linux-orange: #d8d3c9;
 
-  /* Typography (matched to Space Grotesk + IBM Plex Mono) */
-  --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-serif: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: dark;
 }
 
 .theme-blue {
-  /* Cyan Grid Dark Variant (matched to #inside circuit view) */
-  --surface: #070b14;
-  --surface-dim: #050810;
-  --surface-bright: #101b30;
-  --surface-container-lowest: #0b1220;
-  --surface-container-low: #0f182a;
-  --surface-container: #131f36;
-  --surface-container-high: #182742;
-  --surface-container-highest: #1f3152;
-  --surface-variant: #16233b;
-  --on-surface: #eef6ff;
-  --on-surface-variant: #9db4d0;
-  --primary: #86dcfa;
-  --on-primary: #07131e;
-  --primary-container: #16233b;
-  --on-primary-container: #eef6ff;
-  --secondary: #86dcfa;
-  --secondary-deep: #4fb8e0;
-  --on-secondary: #07131e;
-  --secondary-container: rgba(134, 220, 250, 0.16);
-  --on-secondary-container: #eef6ff;
-  --outline: #516a8c;
-  --outline-variant: #2c415e;
-  --line: #2c415e;
-  --surface-litho: #0f182a;
-  --outline-litho: #2c415e;
-  --primary-litho: #86dcfa;
-  --surface-overlay: #0f182a;
-  --on-surface-dark: #eef6ff;
-  --terminal-light-bg: #101b30;
-  --terminal-bg: #080e1a;
-  --terminal-text: #eef6ff;
-  --terminal-header: #132038;
-  --terminal-muted: #9db4d0;
-  --terminal-error: #ff8ea3;
-  --linux-orange: #86dcfa;
+  /* Graphite: the same studio, slightly cooler and lighter steel greys. */
+  --surface: #16181b;
+  --surface-dim: #121417;
+  --surface-bright: #23262a;
+  --surface-container-lowest: #191b1e;
+  --surface-container-low: #1c1e22;
+  --surface-container: #202327;
+  --surface-container-high: #26292e;
+  --surface-container-highest: #2f3237;
+  --surface-variant: #24272b;
+  --on-surface: #e7e9ec;
+  --on-surface-variant: #a2a7ae;
+  --primary: #e7e9ec;
+  --on-primary: #16181b;
+  --primary-container: #2a2d32;
+  --on-primary-container: #e7e9ec;
+  --secondary: #d2d6dc;
+  --secondary-deep: #e7e9ec;
+  --on-secondary: #16181b;
+  --secondary-container: rgba(231, 233, 236, 0.08);
+  --on-secondary-container: #e7e9ec;
+  --cyan: #b3b8bf;
+  --outline: #5c6168;
+  --outline-variant: #33363b;
+  --line: #33363b;
+  --surface-litho: #1c1e22;
+  --outline-litho: #33363b;
+  --primary-litho: #e7e9ec;
+  --surface-overlay: #1c1e22;
+  --on-surface-dark: #e7e9ec;
+  --terminal-light-bg: #202327;
+  --terminal-bg: #131518;
+  --terminal-text: #e7e9ec;
+  --terminal-header: #1c1e22;
+  --terminal-muted: #8f949b;
+  --terminal-error: #e08b7a;
+  --green: #b3b8bf;
+  --linux-orange: #d2d6dc;
+  color-scheme: dark;
 }
 
 .theme-paper {
-  /* Studio Paper Light Variant (matched to main site --paper #e3e1db) */
-  --surface: #e3e1db;
-  --surface-dim: #d6d3cb;
-  --surface-bright: #efedf1;
-  --surface-container-lowest: #f5f3ee;
-  --surface-container-low: #edeae4;
-  --surface-container: #e7e4de;
-  --surface-container-high: #ede8f3;
-  --surface-container-highest: #dfd8eb;
-  --surface-variant: #e5e1ea;
-  --on-surface: #24272a;
-  --on-surface-variant: #5c6064;
-  --primary: #442472;
-  --on-primary: #f5f0fb;
-  --primary-container: #ede8f3;
-  --on-primary-container: #24272a;
-  --secondary: #683fa3;
-  --secondary-deep: #442472;
-  --on-secondary: #ffffff;
-  --secondary-container: rgba(104, 63, 163, 0.14);
-  --on-secondary-container: #2d144f;
-  --outline: #7d8084;
-  --outline-variant: #bfb9c8;
-  --line: #bfb9c8;
-  --surface-litho: #edeae4;
-  --outline-litho: #bfb9c8;
-  --primary-litho: #683fa3;
-  --surface-overlay: #171425;
-  --on-surface-dark: #f3edf9;
-  --linux-orange: #683fa3;
-  --terminal-bg: #171425;
-  --terminal-light-bg: #ede8f3;
-  --terminal-text: #f3edf9;
-  --terminal-header: #211a32;
-  --terminal-muted: #b0a8c1;
-  --terminal-error: #ff7c98;
+  /* Paper: daylight version, warm off-white with ink-black type. */
+  --surface: #ecebe7;
+  --surface-dim: #e2e0db;
+  --surface-bright: #f6f5f2;
+  --surface-container-lowest: #f8f7f4;
+  --surface-container-low: #f3f2ee;
+  --surface-container: #eeede9;
+  --surface-container-high: #e6e4df;
+  --surface-container-highest: #dcdad4;
+  --surface-variant: #e4e2dc;
+  --on-surface: #1b1b1a;
+  --on-surface-variant: #5d5b57;
+  --primary: #1b1b1a;
+  --on-primary: #f6f5f2;
+  --primary-container: #e4e2dc;
+  --on-primary-container: #1b1b1a;
+  --secondary: #2a2a29;
+  --secondary-deep: #1b1b1a;
+  --on-secondary: #f6f5f2;
+  --secondary-container: rgba(27, 27, 26, 0.07);
+  --on-secondary-container: #1b1b1a;
+  --cyan: #5d5b57;
+  --outline: #9a978f;
+  --outline-variant: #d3d0c9;
+  --line: #d3d0c9;
+  --surface-litho: #f3f2ee;
+  --outline-litho: #d3d0c9;
+  --primary-litho: #1b1b1a;
+  --surface-overlay: #1b1b1b;
+  --on-surface-dark: #ece8e0;
+  --linux-orange: #2a2a29;
+  --terminal-bg: #161616;
+  --terminal-light-bg: #f3f2ee;
+  --terminal-text: #ece8e0;
+  --terminal-header: #1f1f1f;
+  --terminal-muted: #8d8a84;
+  --terminal-error: #c8604c;
+  --green: #5d5b57;
+  color-scheme: light;
+}
+
+/* Page colour: active tabs, dock, selection and highlights follow the current page. */
+.os-shell.theme-workstation,
+.os-shell.theme-blue,
+.os-shell.theme-paper {
+  --secondary: var(--page-color, #d8d3c9);
+  --on-secondary: #111111;
+  --secondary-container: color-mix(in srgb, var(--page-color, #d8d3c9) 16%, transparent);
+  --primary-litho: var(--page-color, #d8d3c9);
+  --linux-orange: var(--page-color, #d8d3c9);
+  --green: var(--page-color, #d8d3c9);
 }
 
 *, *::before, *::after {
@@ -175,7 +186,7 @@ body {
   padding: 0;
   border: 2px solid transparent;
   border-radius: 50%;
-  box-shadow: 0 0 0 1px var(--outline-variant);
+  box-shadow: 0 0 0 1px var(--outline);
 }
 
 .theme-swatch.active {
@@ -225,7 +236,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--secondary);
+  background: var(--on-surface-variant);
 }
 
 button, input, textarea, select {

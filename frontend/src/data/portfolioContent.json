@@ -2,25 +2,25 @@
   "themes": [
     {
       "id": "workstation",
-      "label": "RM-1 Night",
-      "swatch": "#C9A6FF"
+      "label": "Studio night",
+      "swatch": "#1B1B1B"
     },
     {
       "id": "blue",
-      "label": "Cyan Grid",
-      "swatch": "#86DCFA"
+      "label": "Graphite",
+      "swatch": "#3A3E44"
     },
     {
       "id": "paper",
-      "label": "Studio Paper",
-      "swatch": "#E3E1DB"
+      "label": "Paper",
+      "swatch": "#ECEBE7"
     }
   ],
   "navItems": [
     {
       "id": "home",
       "label": "Home",
-      "sidebarLabel": "Desktop",
+      "sidebarLabel": "Home",
       "icon": "desktop_windows",
       "path": {
         "mac": "~/profile/init.exe",
@@ -32,8 +32,8 @@
     },
     {
       "id": "about",
-      "label": "Profile",
-      "sidebarLabel": "Journal",
+      "label": "About",
+      "sidebarLabel": "About",
       "icon": "article",
       "path": {
         "mac": "~/raj-mathuria/about.md",
@@ -45,8 +45,8 @@
     },
     {
       "id": "skills",
-      "label": "Code",
-      "sidebarLabel": "Hardware",
+      "label": "Skills",
+      "sidebarLabel": "Skills",
       "icon": "memory",
       "path": {
         "mac": "~/raj-mathuria/skills.config",
@@ -58,7 +58,7 @@
     },
     {
       "id": "projects",
-      "label": "Portfolio",
+      "label": "Projects",
       "sidebarLabel": "Projects",
       "icon": "folder_open",
       "path": {
@@ -72,7 +72,7 @@
     {
       "id": "experience",
       "label": "Experience",
-      "sidebarLabel": "History",
+      "sidebarLabel": "Experience",
       "icon": "history_edu",
       "path": {
         "mac": "~/logs/career.log",
@@ -85,7 +85,7 @@
     {
       "id": "leadership",
       "label": "Leadership",
-      "sidebarLabel": "Manual",
+      "sidebarLabel": "Leadership",
       "icon": "menu_book",
       "path": {
         "mac": "~/man/man1/ldext.1",
@@ -98,7 +98,7 @@
     {
       "id": "contact",
       "label": "Contact",
-      "sidebarLabel": "Network",
+      "sidebarLabel": "Contact",
       "icon": "lan",
       "path": {
         "mac": "~/network/ping.socket",

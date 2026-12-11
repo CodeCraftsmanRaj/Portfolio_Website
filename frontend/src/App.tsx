@@ -1,3 +1,4 @@
+import type React from 'react';
 import { useState, useEffect } from 'react';
 import { OsMode, PageView, ThemeName } from './data/portfolioData';
 import { useDeviceDetection } from './hooks/useDeviceDetection';
@@ -14,6 +15,18 @@ import { ExperiencePage } from './pages/ExperiencePage';
 import { LeadershipPage } from './pages/LeadershipPage';
 import { ContactPage } from './pages/ContactPage';
 import { ResumePage } from './pages/ResumePage';
+
+// Each page has its own colour (same palette as the workstation after its colour reveal).
+const PAGE_COLORS: Record<PageView, string> = {
+  home: '#ff6b2c',
+  about: '#3d6bff',
+  skills: '#ffc93c',
+  projects: '#2ed3a0',
+  experience: '#ff5c8a',
+  leadership: '#3d6bff',
+  contact: '#ff6b2c',
+  resume: '#2ed3a0',
+};
 
 export function App() {
   const { detectedMode, isMobile } = useDeviceDetection();
@@ -207,7 +220,10 @@ export function App() {
         <BootScreen mode={mode} onComplete={handleBootComplete} />
       )}
 
-      <div className={`os-shell mode-${mode.toLowerCase()} theme-${theme} ${terminalOpen ? 'terminal-open' : 'terminal-closed'} ${isMorphing ? 'os-transitioning' : ''}`}>
+      <div
+        className={`os-shell mode-${mode.toLowerCase()} theme-${theme} ${terminalOpen ? 'terminal-open' : 'terminal-closed'} ${isMorphing ? 'os-transitioning' : ''}`}
+        style={{ '--page-color': PAGE_COLORS[activeView] } as React.CSSProperties}
+      >
         {/* OS Top Navigation Bar */}
         <TopBar
           mode={mode}

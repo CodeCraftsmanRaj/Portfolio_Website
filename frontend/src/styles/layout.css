@@ -35,45 +35,91 @@
 }
 
 .topbar-brand {
-  font-family: var(--font-serif);
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   color: var(--on-surface);
   display: flex;
   align-items: center;
   gap: 8px;
+  white-space: nowrap;
 }
 
 .topbar-nav {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 2px;
 }
 
-.topbar-nav button, .topbar-nav a {
-  font-family: var(--font-mono);
-  font-size: 12px;
+.topbar-nav button,
+.topbar-nav a {
+  position: relative;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 6px;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--on-surface-variant);
-  transition: color 0.15s ease;
+  white-space: nowrap;
+  transition: color 0.15s ease, background-color 0.15s ease;
 }
 
-.topbar-nav button:hover, .topbar-nav a:hover {
-  color: var(--secondary);
+.topbar-nav button:hover,
+.topbar-nav a:hover {
+  color: var(--on-surface);
+  background-color: var(--surface-container-high);
 }
 
-.topbar-nav button.active, .topbar-nav a.active {
-  color: var(--secondary);
-  font-weight: 700;
+.topbar-nav button.active,
+.topbar-nav a.active {
+  color: var(--on-surface);
+  background-color: color-mix(in srgb, var(--page-color, var(--on-surface)) 18%, var(--surface-container-high));
+  box-shadow: inset 0 -2px 0 var(--page-color, var(--on-surface));
 }
 
 .topbar-right {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
+}
+
+.topbar-text-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid var(--outline-variant);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  white-space: nowrap;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.topbar-text-btn .material-symbols-outlined {
+  font-size: 16px;
+}
+
+.topbar-text-btn:hover {
+  color: var(--on-surface);
+  border-color: var(--outline);
+}
+
+.topbar-text-btn.active {
+  color: var(--on-primary);
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.topbar-date {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  font-variant-numeric: tabular-nums;
 }
 
 .topbar-icon-btn {
@@ -85,7 +131,7 @@
 }
 
 .topbar-icon-btn:hover {
-  color: var(--secondary);
+  color: var(--on-surface);
 }
 
 .mobile-menu-toggle {
@@ -562,10 +608,22 @@
     background-color: var(--surface);
     border-bottom: 1px solid var(--outline-variant);
     flex-direction: column;
-    padding: 16px 20px;
-    gap: 14px;
+    align-items: stretch;
+    padding: 8px 12px 12px;
+    gap: 2px;
     z-index: 100;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+  }
+
+  .topbar-nav button {
+    height: 40px;
+    text-align: left;
+    font-size: 15px;
+  }
+
+  .topbar-text-label,
+  .topbar-date {
+    display: none;
   }
   
   .topbar-nav.open {
@@ -676,22 +734,48 @@
   opacity: 1;
 }
 
-/* RM-1 Workstation Atmospheric Grid & Glow (matched to main 3D site) */
-.theme-workstation .main-canvas {
+/* Plain studio backdrop: a soft key light, no grid. */
+.theme-workstation .main-canvas,
+.theme-blue .main-canvas {
   background-color: var(--surface);
-  background-image:
-    repeating-linear-gradient(90deg, rgba(210, 182, 255, 0.055) 0 1px, transparent 1px 56px),
-    repeating-linear-gradient(0deg, rgba(210, 182, 255, 0.055) 0 1px, transparent 1px 56px),
-    radial-gradient(ellipse at 89% 22%, rgba(154, 40, 121, 0.28) 0%, rgba(87, 29, 96, 0.14) 36%, transparent 68%),
-    radial-gradient(ellipse at 25% 18%, rgba(57, 43, 112, 0.32), transparent 62%);
+  background-image: radial-gradient(ellipse 70% 60% at 78% 0%, color-mix(in srgb, var(--on-surface) 4%, transparent), transparent 70%);
   background-attachment: local;
 }
 
-.theme-blue .main-canvas {
-  background-color: var(--surface);
-  background-image:
-    repeating-linear-gradient(90deg, rgba(134, 220, 250, 0.05) 0 1px, transparent 1px 56px),
-    repeating-linear-gradient(0deg, rgba(134, 220, 250, 0.05) 0 1px, transparent 1px 56px),
-    radial-gradient(circle at 50% 25%, rgba(16, 27, 48, 0.72) 0%, transparent 72%);
-  background-attachment: local;
+/* Page tabs collapse into a menu before they can collide with the right-hand controls. */
+@media (max-width: 1100px) {
+  .topbar-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 8px 12px 12px;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--outline-variant);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+  }
+
+  .topbar-nav.open {
+    display: flex;
+  }
+
+  .topbar-nav button {
+    height: 40px;
+    text-align: left;
+    font-size: 15px;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+  }
+
+  .topbar-text-label,
+  .topbar-date {
+    display: none;
+  }
 }

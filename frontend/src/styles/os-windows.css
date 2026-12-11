@@ -174,3 +174,12 @@
     margin-right: 6px; 
   }
 }
+
+.mode-win .sidebar-litho,
+.mode-win .sidebar-nav-list {
+  scrollbar-width: none;
+}
+.mode-win .sidebar-litho::-webkit-scrollbar,
+.mode-win .sidebar-nav-list::-webkit-scrollbar {
+  display: none;
+}

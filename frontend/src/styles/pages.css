@@ -872,9 +872,6 @@
   color: var(--secondary);
   font-weight: 600;
   position: relative;
-  background-image: repeating-linear-gradient(45deg, color-mix(in srgb, var(--secondary) 12%, transparent) 0 12px, transparent 12px 24px);
-  background-position: 0 0, 10px 10px;
-  background-size: 20px 20px;
 }
 
 .project-render-screen span {
