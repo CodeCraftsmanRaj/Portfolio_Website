@@ -16,17 +16,8 @@ import { LeadershipPage } from './pages/LeadershipPage';
 import { ContactPage } from './pages/ContactPage';
 import { ResumePage } from './pages/ResumePage';
 
-// Each page has its own colour (same palette as the workstation after its colour reveal).
-const PAGE_COLORS: Record<PageView, string> = {
-  home: '#ff6b2c',
-  about: '#3d6bff',
-  skills: '#ffc93c',
-  projects: '#2ed3a0',
-  experience: '#ff5c8a',
-  leadership: '#3d6bff',
-  contact: '#ff6b2c',
-  resume: '#2ed3a0',
-};
+// One accent for every page, matching the workstation after its colour reveal (white with signal orange).
+const ACCENT = '#ff6b2c';
 
 export function App() {
   const { detectedMode, isMobile } = useDeviceDetection();
@@ -113,8 +104,9 @@ export function App() {
   }, [mode, isMobile]);
 
   const [theme, setTheme] = useState<ThemeName>(() => {
+    // Arriving from the workstation (after its colour reveal): start in the bright Paper theme.
     if (new URLSearchParams(window.location.search).get('entry') === 'workstation') {
-      return 'workstation';
+      return 'paper';
     }
     try {
       const saved = localStorage.getItem('portfolio-theme-v2') as ThemeName;
@@ -222,7 +214,7 @@ export function App() {
 
       <div
         className={`os-shell mode-${mode.toLowerCase()} theme-${theme} ${terminalOpen ? 'terminal-open' : 'terminal-closed'} ${isMorphing ? 'os-transitioning' : ''}`}
-        style={{ '--page-color': PAGE_COLORS[activeView] } as React.CSSProperties}
+        style={{ '--page-color': ACCENT } as React.CSSProperties}
       >
         {/* OS Top Navigation Bar */}
         <TopBar
