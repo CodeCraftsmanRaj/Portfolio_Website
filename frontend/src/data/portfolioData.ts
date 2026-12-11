@@ -403,8 +403,8 @@ export const socialLinks = [
   {
     label: 'Professional Network',
     protocol: 'ssh -p 22',
-    target: 'linkedin@raj-mathuria-98a710283',
-    url: 'https://www.linkedin.com/in/raj-mathuria-98a710283/',
+    target: 'linkedin@rajmathuria',
+    url: 'https://www.linkedin.com/in/rajmathuria/',
   },
   {
     label: 'Micro-broadcasts',

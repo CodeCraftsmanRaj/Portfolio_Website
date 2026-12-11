@@ -16,8 +16,15 @@ import { LeadershipPage } from './pages/LeadershipPage';
 import { ContactPage } from './pages/ContactPage';
 import { ResumePage } from './pages/ResumePage';
 
-// One accent for every page, matching the workstation after its colour reveal (white with signal orange).
-const ACCENT = '#ff6b2c';
+// One accent for every page, matching the workstation's look after its colour reveal.
+const LOOK_ACCENTS: Record<string, { accent: string; dark: boolean }> = {
+  orange: { accent: '#ff6b2c', dark: false },
+  sage: { accent: '#5f8a64', dark: false },
+  cobalt: { accent: '#2f5bff', dark: false },
+  graphite: { accent: '#ffb02e', dark: true },
+};
+const LOOK = LOOK_ACCENTS[new URLSearchParams(window.location.search).get('look') ?? ''] ?? LOOK_ACCENTS.sage;
+const ACCENT = LOOK.accent;
 
 export function App() {
   const { detectedMode, isMobile } = useDeviceDetection();
@@ -104,9 +111,9 @@ export function App() {
   }, [mode, isMobile]);
 
   const [theme, setTheme] = useState<ThemeName>(() => {
-    // Arriving from the workstation (after its colour reveal): start in the bright Paper theme.
+    // Arriving from the workstation (after its colour reveal): match its look (Paper for white builds).
     if (new URLSearchParams(window.location.search).get('entry') === 'workstation') {
-      return 'paper';
+      return LOOK.dark ? 'workstation' : 'paper';
     }
     try {
       const saved = localStorage.getItem('portfolio-theme-v2') as ThemeName;
