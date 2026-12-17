@@ -2,8 +2,8 @@
   "themes": [
     {
       "id": "workstation",
-      "label": "Studio night",
-      "swatch": "#1B1B1B"
+      "label": "Sky night",
+      "swatch": "#0D1730"
     },
     {
       "id": "blue",
@@ -12,8 +12,8 @@
     },
     {
       "id": "paper",
-      "label": "Paper",
-      "swatch": "#ECEBE7"
+      "label": "Sky day",
+      "swatch": "#E2ECF8"
     }
   ],
   "navItems": [

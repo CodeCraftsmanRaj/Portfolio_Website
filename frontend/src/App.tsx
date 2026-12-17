@@ -18,12 +18,13 @@ import { ResumePage } from './pages/ResumePage';
 
 // One accent for every page, matching the workstation's look after its colour reveal.
 const LOOK_ACCENTS: Record<string, { accent: string; dark: boolean }> = {
-  orange: { accent: '#ff6b2c', dark: false },
-  sage: { accent: '#5f8a64', dark: false },
-  cobalt: { accent: '#2f5bff', dark: false },
-  graphite: { accent: '#ffb02e', dark: true },
+  skyLight: { accent: '#2f6fe4', dark: false },
+  skyDark: { accent: '#4c8ef0', dark: true },
 };
-const LOOK = LOOK_ACCENTS[new URLSearchParams(window.location.search).get('look') ?? ''] ?? LOOK_ACCENTS.sage;
+// Older look names from earlier links map onto Sky Blue.
+const LOOK_ALIASES: Record<string, string> = { sage: 'skyLight', orange: 'skyLight', cobalt: 'skyLight', graphite: 'skyDark' };
+const rawLook = new URLSearchParams(window.location.search).get('look') ?? '';
+const LOOK = LOOK_ACCENTS[LOOK_ALIASES[rawLook] ?? rawLook] ?? LOOK_ACCENTS.skyLight;
 const ACCENT = LOOK.accent;
 
 export function App() {
