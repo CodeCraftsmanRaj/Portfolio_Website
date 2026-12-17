@@ -1,5 +1,5 @@
 import React from 'react';
-import { OsMode, PageView, personalData, socialLinks } from '../data/portfolioData';
+import { OsMode, PageView, personalData, socialLinks, education } from '../data/portfolioData';
 import { WindowCard } from '../components/WindowCard';
 
 interface ResumePageProps {
@@ -43,14 +43,16 @@ export const ResumePage: React.FC<ResumePageProps> = ({ mode, onWindowClose }) =
           </div>
           <div className="resume-meta-block">
             <span className="resume-kicker">Education</span>
-            <p>Sardar Patel Institute of Technology</p>
-            <p>Indian Institute of Technology Madras</p>
+            {education.map((item) => (
+              <p key={item.institution}>{item.institution}</p>
+            ))}
           </div>
           <div className="resume-meta-block">
             <span className="resume-kicker">Network</span>
             {socialLinks.slice(0, 2).map((link) => (
               <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer">{link.target}</a>
             ))}
+            <a href={personalData.orcidUrl} target="_blank" rel="noopener noreferrer">ORCID: {personalData.orcid}</a>
             <a href="mailto:rajmathuria79@gmail.com">rajmathuria79@gmail.com</a>
             <a href="tel:+918104882231">+91 8104882231</a>
           </div>

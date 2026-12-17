@@ -69,6 +69,26 @@ export const AboutPage: React.FC<AboutPageProps> = ({ mode, onViewChange, onWind
                   <span className="muted-text">Timezone</span>
                   <span>{personalData.timezone}</span>
                 </div>
+                <div className="about-status-row">
+                  <span className="muted-text">ORCID</span>
+                  <a
+                    href={personalData.orcidUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="crimson-text"
+                    style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', textDecoration: 'underline' }}
+                  >
+                    {personalData.orcid}
+                  </a>
+                </div>
+                <div className="about-status-row">
+                  <span className="muted-text">Profiles</span>
+                  <span style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', fontFamily: 'var(--font-mono)', fontSize: '12px' }}>
+                    <a href="https://www.semanticscholar.org/author/2437549572" target="_blank" rel="noopener noreferrer" className="crimson-text" style={{ textDecoration: 'underline' }}>Semantic Scholar</a>
+                    <a href="https://builder.aws.com/community/@rajworks090905" target="_blank" rel="noopener noreferrer" className="crimson-text" style={{ textDecoration: 'underline' }}>AWS Builder</a>
+                    <a href="https://www.kaggle.com/rajmathuria" target="_blank" rel="noopener noreferrer" className="crimson-text" style={{ textDecoration: 'underline' }}>Kaggle</a>
+                  </span>
+                </div>
               </div>
             </div>
 
@@ -118,7 +138,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ mode, onViewChange, onWind
             <article key={item.institution}>
               <h3>{item.institution}</h3>
               <p>{item.degree}</p>
-              <span>{item.detail} / {item.period} / {item.result}</span>
+              <span>{item.detail} · {item.period} · {item.result}</span>
             </article>
           ))}
         </section>
@@ -130,6 +150,19 @@ export const AboutPage: React.FC<AboutPageProps> = ({ mode, onViewChange, onWind
               <h3>{item.venue}</h3>
               <p>{item.title}</p>
               <span>{item.detail}</span>
+              {item.link && (
+                <div style={{ marginTop: '6px' }}>
+                  <a
+                    href={item.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="crimson-text"
+                    style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', textDecoration: 'underline' }}
+                  >
+                    {item.linkLabel || 'View Publication'} ↗
+                  </a>
+                </div>
+              )}
             </article>
           ))}
         </section>

@@ -1,67 +1,62 @@
-import React from 'react';
 import { OsMode, PageView, experienceList } from '../data/portfolioData';
 import { WindowCard } from '../components/WindowCard';
-import { useScrollReveal } from '../hooks/useScrollReveal';
 
 interface ExperiencePageProps {
   mode: OsMode;
   onWindowClose?: (view: PageView) => void;
 }
 
-export const ExperiencePage: React.FC<ExperiencePageProps> = ({ mode, onWindowClose }) => {
-  const containerRef = useScrollReveal({ staggerDelayMs: 100 });
-
-  const handleExportPdf = () => {
-    window.print();
-  };
-
+export function ExperiencePage({ mode, onWindowClose }: ExperiencePageProps) {
   return (
-    <div ref={containerRef} style={{ maxWidth: '1080px', width: '100%', margin: '0 auto', flex: 1, display: 'flex', flexDirection: 'column' }}>
-      <WindowCard mode={mode} activeView="experience" title="/var/log/experience" onClose={() => onWindowClose?.('experience')}>
-        <div style={{ padding: '36px 36px 48px' }}>
-          {/* Vertical Timeline */}
-          <div className="timeline-wrapper">
+    <div className="work-page">
+      <WindowCard mode={mode} activeView="experience" onClose={() => onWindowClose?.('experience')}>
+        <div className="work-content">
+          <header className="work-header">
+            <h1>Work &amp; research</h1>
+            <a className="btn-outline" href={`${import.meta.env.BASE_URL}Raj_resume.pdf`} download="Raj-Mathuria-Resume.pdf">Download résumé</a>
+          </header>
+          <ol className="work-roles">
             {experienceList.map((item) => (
-              <div key={item.id} data-reveal className="timeline-entry">
-                {/* Timeline Dot Indicator */}
-                <div className={`timeline-dot ${item.isActive ? 'active' : ''}`}>
-                  <div className="timeline-dot-inner"></div>
-                </div>
-
-                {/* Timeline Content Card */}
-                <div className={`timeline-card hover-lift ${item.isActive ? 'active' : ''}`}>
-                  <div className="timeline-card-header">
+              <li key={item.id}>
+                <article className="work-card work-role">
+                  <header className="work-role-heading">
                     <div>
-                      <h3>{item.role}</h3>
-                      <div className="company">{item.company}</div>
+                      <p className="work-meta">{item.company}</p>
+                      <h2>{item.role}</h2>
                     </div>
-                    <span className="period">{item.period}</span>
+                    <div className="work-period">
+                      <span>{item.period}</span>
+                      {item.location && <span>{item.location}</span>}
+                    </div>
+                  </header>
+                  <div className="work-role-body">
+                    <div>
+                      <h3>{item.headline}</h3>
+                      <p>{item.summary}</p>
+                      <ul>{item.achievements.map((achievement) => <li key={achievement}>{achievement}</li>)}</ul>
+                    </div>
+                    <aside>
+                      <p className="work-meta">{item.focus}</p>
+                      <dl className="work-impact">
+                        {item.metrics.map((metric) => (
+                          <div key={metric.label}><dt>{metric.label}</dt><dd>{metric.value}</dd></div>
+                        ))}
+                      </dl>
+                      {item.links.length > 0 && (
+                        <div className="work-links">
+                          {item.links.map((link) => (
+                            <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>
+                          ))}
+                        </div>
+                      )}
+                    </aside>
                   </div>
-
-                  <ul className="timeline-achievements">
-                    {item.achievements.map((bullet, idx) => (
-                      <li key={idx}>{bullet}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
+                </article>
+              </li>
             ))}
-          </div>
-
-          {/* Timeline Footer End */}
-          <div data-reveal className="timeline-footer-end">
-            <p>-- End of Log --</p>
-            <button
-              type="button"
-              className="btn-primary btn-press"
-              onClick={handleExportPdf}
-            >
-              <span className="material-symbols-outlined" style={{ fontSize: 16 }}>download</span>
-              <span>Export PDF</span>
-            </button>
-          </div>
+          </ol>
         </div>
       </WindowCard>
     </div>
   );
-};
+}

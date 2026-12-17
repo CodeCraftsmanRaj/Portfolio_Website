@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, FormEvent } from 'react'
-import { OsMode, PageView } from '../data/portfolioData'
+import { OsMode, PageView, experienceList, projectsList, socialLinks } from '../data/portfolioData'
 
 interface TerminalProps {
   mode: OsMode
@@ -179,13 +179,13 @@ export const Terminal: React.FC<TerminalProps> = ({
     } else if (activeView === 'skills') {
       initialText = `user@devos:~/skills$ dpkg --list --status=installed\nScanning core binaries and framework dependencies...\n[OK] JavaScript/TS, Python, Go, Rust, PostgreSQL active.\n[STATUS] All packages operational.`
     } else if (activeView === 'projects') {
-      initialText = `user@devos:~/workspace/repositories$ ls -la\ndrwxr-xr-x  4 root root 4096 Oct 26 12:00 core_engine_v3.rs\ndrwxr-xr-x  2 root root 4096 Oct 25 18:30 lexer.c\ndrwxr-xr-x  3 root root 4096 Oct 24 14:15 neural_vis.py\ndrwxr-xr-x  5 root root 4096 Oct 22 09:40 thesis_sim.go`
+      initialText = ['user@devos:~/workspace$ ls projects', ...projectsList.map((project) => project.title)].join('\n')
     } else if (activeView === 'experience') {
-      initialText = `root@devos ~/experience$ cat status.log\nLoading career milestones...\n[OK] Systems Architect profile loaded.\n[OK] Engineering history verified.`
+      initialText = ['user@devos:~/workspace$ cat experience', ...experienceList.map((item) => `${item.period} · ${item.company} · ${item.role}`)].join('\n')
     } else if (activeView === 'leadership') {
       initialText = `DevOS v2.0.4 - System initialized.\nroot@devos:~$ tail -f /var/log/leadership.log\n[INFO] Loading mentorship records... OK\n[INFO] Compiling speaking engagements... OK`
     } else if (activeView === 'contact') {
-      initialText = `[system@devos ~]$ Initializing contact module... Ready for input.\nraj@network:~$ ping -c 3 raj-mathuria.dev\n64 bytes from 127.0.0.1: icmp_seq=1 ttl=64 time=0.042 ms\n64 bytes from 127.0.0.1: icmp_seq=2 ttl=64 time=0.038 ms\nConnection established.`
+      initialText = ['user@devos:~/workspace$ cat contact', ...socialLinks.map((link) => `${link.label} · ${link.target}`)].join('\n')
     } else if (activeView === 'resume') {
       initialText = `user@devos:~/documents$ open Raj_resume.pdf\nLoading verified career dossier...\n[OK] Resume PDF mounted in workspace.`
     }

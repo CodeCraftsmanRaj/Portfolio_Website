@@ -143,7 +143,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ mode, onWindowClose })
                   ></textarea>
                 </div>
 
-                {status === 'sent' && (
+                {(status === 'sent' || status === 'error') && (
                   <div
                     style={{
                       padding: '10px 14px',
@@ -151,7 +151,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ mode, onWindowClose })
                       border: '1px solid var(--outline-variant)',
                       fontFamily: 'var(--font-mono)',
                       fontSize: '12px',
-                      color: 'var(--secondary)',
+                      color: status === 'sent' ? 'var(--secondary)' : '#ff6b6b',
                     }}
                   >
                     {feedbackMsg}

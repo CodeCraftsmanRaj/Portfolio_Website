@@ -1,0 +1,886 @@
+{
+  "projects": [
+    {
+      "id": "kalam-gandiva",
+      "title": "Kalam & Gandiva AI",
+      "event": "Gandiva Labs · EdTech product",
+      "description": "Kalam pairs a realistic mock-test interface with concept-by-concept results. Coaching centres can run white-label computer-based and OMR exams, while Gandiva AI evaluates handwritten answers step by step.",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "AI vision",
+        "Exam analytics"
+      ],
+      "links": [
+        {
+          "label": "Open Kalam",
+          "url": "https://kalam.gandivalabs.com/",
+          "kind": "site"
+        },
+        {
+          "label": "Kalam for Classes",
+          "url": "https://kalam.gandivalabs.com/classes",
+          "kind": "site"
+        },
+        {
+          "label": "Product film",
+          "url": "https://media.gandivalabs.com/kalam/film.mp4",
+          "kind": "video"
+        },
+        {
+          "label": "Handwritten marking walkthrough",
+          "url": "https://media.gandivalabs.com/kalam/checking.mp4",
+          "kind": "video"
+        },
+        {
+          "label": "Gandiva AI demo",
+          "url": "https://media.gandivalabs.com/gandiva-ai-checking-demo.mp4",
+          "kind": "video"
+        }
+      ],
+      "live": "https://kalam.gandivalabs.com/",
+      "preview": {
+        "image": "project-previews/kalam-gandiva.webp",
+        "alt": "Kalam demo frame showing the timed JEE practice exam and question palette",
+        "caption": "Kalam product walkthrough"
+      },
+      "workflow": [
+        {
+          "label": "Exam content",
+          "components": [
+            "Question bank",
+            "Class assessments"
+          ]
+        },
+        {
+          "label": "Delivery",
+          "components": [
+            "Computer-based testing",
+            "OMR & handwriting"
+          ]
+        },
+        {
+          "label": "Feedback",
+          "components": [
+            "Concept reports",
+            "Gandiva AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "karobar",
+      "title": "Karobar",
+      "event": "Gandiva Labs · CRM and ERP",
+      "description": "A customizable business workspace for customer records, sales pipelines, and billing. Available on the web and Android.",
+      "tags": [
+        "ERP",
+        "CRM",
+        "Android"
+      ],
+      "live": "https://karobaar.gandivalabs.com/",
+      "links": [
+        {
+          "label": "Open Karobar",
+          "url": "https://karobaar.gandivalabs.com/"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.gandhiva.squareerp"
+        }
+      ]
+    },
+    {
+      "id": "drishtiksha",
+      "title": "Drishtiksha",
+      "event": "Smart India Hackathon 2024 · National Winner",
+      "description": "Led Team Apex 0110 to win problem statement SIH1683 at Smart India Hackathon 2024. Drishtiksha combined visual and audio models in a deepfake analysis tool, with a web dashboard and browser extension.",
+      "tags": [
+        "PyTorch DDP",
+        "FastAPI",
+        "React 19",
+        "Node / BullMQ",
+        "Chrome MV3"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/Drishtiksha",
+          "kind": "github"
+        },
+        {
+          "label": "SIH 2024 Result",
+          "url": "https://www.sih.gov.in/sih2024/sih2024-grand-finale-result",
+          "kind": "site"
+        },
+        {
+          "label": "Team announcement on LinkedIn",
+          "url": "https://www.linkedin.com/posts/vir-bhalani-vcb72_sih2024-smartindiahackathon-deepfakedetection-activity-7276148715927539712-y1QN",
+          "kind": "linkedin"
+        }
+      ],
+      "preview": {
+        "image": "project-previews/drishtiksha.webp",
+        "alt": "Request lifecycle diagram from the Drishtiksha repository",
+        "caption": "Repository diagram · request lifecycle"
+      },
+      "workflow": [
+        {
+          "label": "Media intake",
+          "components": [
+            "Video submission"
+          ]
+        },
+        {
+          "label": "Parallel analysis",
+          "components": [
+            "Visual model",
+            "Audio model"
+          ]
+        },
+        {
+          "label": "Review",
+          "components": [
+            "Detection report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radarcast-net",
+      "title": "RadarCast-Net",
+      "event": "ISRO / NRSC BAH Hackathon · Finalist",
+      "description": "Precipitation nowcasting on ISRO C-band Doppler Weather Radar NetCDF data using optical flow, Kalman filtering, and CNN-LSTM architectures, achieving 90.82% accuracy (9.18% error) with a Python visualization UI.",
+      "tags": [
+        "PyTorch",
+        "CNN-LSTM",
+        "Optical Flow",
+        "Kalman Filter",
+        "NetCDF4"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/ISRO-BAH-Final",
+          "kind": "github"
+        }
+      ],
+      "preview": {
+        "image": "project-previews/radarcast-net.webp",
+        "alt": "RadarCast-Net interface displaying a radar preview",
+        "caption": "Repository screenshot · radar viewer"
+      },
+      "workflow": [
+        {
+          "label": "Radar input",
+          "components": [
+            "Doppler volumes"
+          ]
+        },
+        {
+          "label": "Forecasting",
+          "components": [
+            "Motion estimate",
+            "Sequence model"
+          ]
+        },
+        {
+          "label": "Visualization",
+          "components": [
+            "Python viewer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kisanverse",
+      "title": "KisanVerse",
+      "event": "Meta & The/Nudge AI Challenge · Top 10",
+      "description": "Agricultural AI platform combining N-BEATS price prediction (92.48% acc), ResNet50 soil classification (94.34%), CNN disease detection (99.44%), Open-Meteo forecasts, Hybrid AI + RAG, and voice/Ollama guidance.",
+      "tags": [
+        "ResNet50",
+        "N-BEATS",
+        "CNN",
+        "RAG & Ollama",
+        "Open-Meteo"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/TheNudge",
+          "kind": "github"
+        },
+        {
+          "label": "Demo Video",
+          "url": "https://www.youtube.com/watch?v=fjNl10d3sgE",
+          "kind": "youtube"
+        },
+        {
+          "label": "Finale recap on LinkedIn",
+          "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7360366718591844352/",
+          "kind": "linkedin"
+        }
+      ],
+      "preview": {
+        "image": "project-previews/kisanverse.webp",
+        "alt": "KisanVerse crop forecasting interface",
+        "caption": "Repository screenshot · crop forecast"
+      },
+      "workflow": [
+        {
+          "label": "Farm inputs",
+          "components": [
+            "Photos",
+            "Market & weather data"
+          ]
+        },
+        {
+          "label": "Model services",
+          "components": [
+            "Crop price forecasts",
+            "Soil classification",
+            "Disease detection"
+          ]
+        },
+        {
+          "label": "Advisory",
+          "components": [
+            "Voice & chat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cansat-2025",
+      "title": "CanSat 2025 Telemetry",
+      "event": "AAS CanSat 2025 · Team Spriha",
+      "description": "Led SPIT’s Team Spriha on flight software and ground control for the 2025 CanSat competition. The team placed 10th globally at the preliminary design review.",
+      "tags": [
+        "C/C++",
+        "Python",
+        "Telemetry",
+        "Serial RF",
+        "Ground Station"
+      ],
+      "links": [
+        {
+          "label": "Team Spriha",
+          "url": "https://team-spriha.netlify.app/",
+          "kind": "site"
+        }
+      ],
+      "workflow": [
+        {
+          "label": "Flight software",
+          "components": [
+            "Onboard sensors"
+          ]
+        },
+        {
+          "label": "Radio link",
+          "components": [
+            "Serial RF"
+          ]
+        },
+        {
+          "label": "Ground station",
+          "components": [
+            "Python decoder",
+            "Operator display"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contextforge",
+      "title": "ContextForge",
+      "event": "Amazon × WeMakeDevs · First Commit",
+      "description": "Built on AWS Lambda, API Gateway, DynamoDB, S3, and Bedrock (Claude Haiku 4.5 / Titan v2) with Electron & Chrome clients—featuring tri-index search (Keyword, Vector, Graph), 8 retrieval paradigms, and tag-based RBAC.",
+      "tags": [
+        "AWS Bedrock",
+        "Lambda",
+        "Tri-Index RAG",
+        "Electron",
+        "Chrome Ext"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/MAANG_paglu",
+          "kind": "github"
+        },
+        {
+          "label": "Video Demo",
+          "url": "https://www.youtube.com/watch?v=gTbsAqlYaK0",
+          "kind": "youtube"
+        },
+        {
+          "label": "AWS Blog",
+          "url": "https://builder.aws.com/content/3Jaut1kgcgvcsXw7gQx44KrAafO/our-backend-worked-on-a-laptop-lambda-had-other-plans",
+          "kind": "site"
+        }
+      ],
+      "preview": {
+        "image": "project-previews/contextforge.webp",
+        "alt": "ContextForge demo video thumbnail",
+        "caption": "ContextForge demo walkthrough"
+      },
+      "workflow": [
+        {
+          "label": "Clients",
+          "components": [
+            "Electron",
+            "Chrome"
+          ]
+        },
+        {
+          "label": "Indexed retrieval",
+          "components": [
+            "Keyword",
+            "Vector",
+            "Graph"
+          ]
+        },
+        {
+          "label": "Answer service",
+          "components": [
+            "API Gateway & Lambda",
+            "Amazon Bedrock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infrabuddy",
+      "title": "InfraBuddy",
+      "event": "Systems Plus Hackathon 2026 · First Prize",
+      "description": "Built an on-device IT support assistant with Ollama and FastAPI. Unresolved issues turn into automatically classified support tickets for the React admin portal.",
+      "tags": [
+        "Ollama",
+        "FastAPI",
+        "React / Vite",
+        "Scikit-learn",
+        "uv & bun"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/InfraBuddy",
+          "kind": "github"
+        }
+      ],
+      "workflow": [
+        {
+          "label": "Employee device",
+          "components": [
+            "Support chat"
+          ]
+        },
+        {
+          "label": "Local assistance",
+          "components": [
+            "FastAPI + Ollama"
+          ]
+        },
+        {
+          "label": "Escalation",
+          "components": [
+            "Ticket classifier",
+            "Admin portal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprintsmith",
+      "title": "SprintSmith v2",
+      "event": "Open Source",
+      "description": "Dockerized enterprise search & hybrid RAG platform (Python, TypeScript, pgvector, Docling, uv, Prometheus/Grafana) featuring a LangGraph QA loop, Vector + Knowledge-Tree RRF (k=60), and 258 passing tests.",
+      "tags": [
+        "Python",
+        "LangGraph",
+        "pgvector RRF",
+        "Docling",
+        "Grafana"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/SprintSmith",
+          "kind": "github"
+        },
+        {
+          "label": "Open SprintSmith (sign-in required)",
+          "url": "https://app.rajmathuria.me/",
+          "kind": "site"
+        }
+      ],
+      "live": "https://app.rajmathuria.me/",
+      "workflow": [
+        {
+          "label": "Indexing",
+          "components": [
+            "Docling"
+          ]
+        },
+        {
+          "label": "Hybrid search",
+          "components": [
+            "pgvector",
+            "Knowledge tree",
+            "Rank fusion"
+          ]
+        },
+        {
+          "label": "Answer & evaluation",
+          "components": [
+            "LangGraph",
+            "Metrics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drugenix",
+      "title": "Drugenix",
+      "event": "Biomedical Agentic AI · Final Year",
+      "description": "7-agent disease & symptom drug repurposing pipeline combining PubMed E-Utilities, biomedical NER, Open Targets/ChEMBL/CTD, PyKEEN TransE (AUROC 0.883, Hit@10 0.933), PubChem ADMET, and ClinicalTrials.gov v2.",
+      "tags": [
+        "7-Agent AI",
+        "Biomedical NER",
+        "PyKEEN TransE",
+        "FastAPI",
+        "React 18"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/Drugenix",
+          "kind": "github"
+        }
+      ],
+      "workflow": [
+        {
+          "label": "Evidence",
+          "components": [
+            "Literature & datasets"
+          ]
+        },
+        {
+          "label": "Candidate ranking",
+          "components": [
+            "Entity extraction",
+            "Knowledge graph"
+          ]
+        },
+        {
+          "label": "Review",
+          "components": [
+            "Evidence interface"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autorag",
+      "title": "Auto-RAG",
+      "event": "MLOps & Production RAG · GitHub",
+      "description": "Docker-first RAG platform featuring FastAPI, LangChain, Chroma, Gemini/OpenAI, Jenkins CI/CD, SonarQube static checks, Terraform/Helm deployment, and Prometheus + Grafana observability.",
+      "tags": [
+        "FastAPI",
+        "LangChain",
+        "Jenkins",
+        "Terraform / Helm",
+        "Grafana"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/AutoRAG",
+          "kind": "github"
+        }
+      ],
+      "workflow": [
+        {
+          "label": "Build & release",
+          "components": [
+            "Jenkins + SonarQube",
+            "Terraform & Helm"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "components": [
+            "FastAPI + LangChain",
+            "Chroma"
+          ]
+        },
+        {
+          "label": "Observability",
+          "components": [
+            "Prometheus",
+            "Grafana"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amazon-entity-resolution",
+      "title": "Amazon ML Challenge",
+      "event": "Amazon ML Challenge 2026 · Team Amazites",
+      "description": "Ranked 59th on the public leaderboard for business entity resolution. Team Amazites combined a neural ensemble with LightGBM and graph features to decide whether candidate records represented the same business.",
+      "tags": [
+        "PyTorch",
+        "8.79B Ensemble",
+        "LightGBM",
+        "Entity Graph"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/CodeCraftsmanRaj/Amazon_Final",
+          "kind": "github"
+        },
+        {
+          "label": "Unstop Event",
+          "url": "https://unstop.com/hackathons/crp-amazon-ml-challenge-2026-amazon-1743604",
+          "kind": "site"
+        }
+      ],
+      "workflow": [
+        {
+          "label": "Candidate pairs",
+          "components": [
+            "Business records"
+          ]
+        },
+        {
+          "label": "Scoring",
+          "components": [
+            "Neural ensemble",
+            "LightGBM"
+          ]
+        },
+        {
+          "label": "Submission",
+          "components": [
+            "Blended predictions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desert-perception",
+      "title": "Desert Perception",
+      "event": "SPIT Hackathon 2026 · ByteWorks",
+      "description": "U-MixFormer (32.7M params, ConvNeXt-Tiny) 7-class desert segmentation with IR/Ultrasonic fusion—running 25+ FPS on A100 (~28 FPS RTX 4090) and validated under synthetic fog/mist via FastAPI + Next.js 14.",
+      "tags": [
+        "U-MixFormer",
+        "ConvNeXt-Tiny",
+        "FastAPI",
+        "Next.js 14",
+        "IR Fusion"
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/SPIT-Hackathon-2026/ByteWorks-Desert_Perception_System",
+          "kind": "github"
+        }
+      ],
+      "preview": {
+        "image": "project-previews/desert-perception.webp",
+        "alt": "The Desert Perception demo landing page",
+        "caption": "Repository demo · project interface"
+      },
+      "workflow": [
+        {
+          "label": "Inputs",
+          "components": [
+            "Camera frames",
+            "Range sensors"
+          ]
+        },
+        {
+          "label": "Perception",
+          "components": [
+            "U-MixFormer",
+            "Sensor fusion"
+          ]
+        },
+        {
+          "label": "Review",
+          "components": [
+            "FastAPI + Next.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nlp-sentiment",
+      "title": "Financial Sentiment XLex + EnhancedFinSentiBERT",
+      "description": "Multi-branch BERT with SHAP-derived XLex lexicon and Neutral branch evaluated on Financial PhraseBank, achieving 99.29% accuracy, 99.03% precision, 98.38% recall, and 98.68% F1.",
+      "tags": [
+        "BERT",
+        "SHAP / XLex",
+        "FinTech NLP",
+        "PyTorch"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CodeCraftsmanRaj/NLP-Project"
+        }
+      ]
+    },
+    {
+      "id": "vaani",
+      "title": "Vaani — Voice Banking GenAI",
+      "description": "An offline-first multilingual voice assistant prototype for banking, built for the PSBs Hackathon 2026.",
+      "tags": [
+        "Voice AI",
+        "Offline GenAI",
+        "Banking",
+        "Multilingual"
+      ],
+      "links": [
+        {
+          "label": "Demo Video",
+          "url": "https://www.youtube.com/watch?v=toj3tizcDf4"
+        }
+      ]
+    },
+    {
+      "id": "proctor-guard",
+      "title": "ProctorGuard",
+      "description": "IICPC Track 3 VM and remote-access integrity monitor pairing a Python detection agent with a FastAPI/PostgreSQL backend and React/TypeScript/Vite telemetry dashboard.",
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "TypeScript",
+        "Security"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CodeCraftsmanRaj/IICPC-TRACK3-Raj"
+        },
+        {
+          "label": "Demo Video",
+          "url": "https://www.youtube.com/watch?v=NStSAZsDsWA"
+        }
+      ]
+    },
+    {
+      "id": "adobe-audit",
+      "title": "Brand AI Readiness Audit",
+      "description": "Adobe University Hackathon 2026 Round 3 5-skill Agent Skill Marketplace auditing crawl/render readiness, entity corroboration, content extractability, and engagement continuity.",
+      "tags": [
+        "Agent Skills",
+        "Python",
+        "AI Audit",
+        "Adobe"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CodeCraftsmanRaj/adobe-skill-marketplace"
+        }
+      ]
+    },
+    {
+      "id": "hyprland-setup",
+      "title": "Hyprland Workstation Setup",
+      "description": "Arch / EndeavourOS Hyprland 0.57+ configuration coexisting with KDE Plasma, NVIDIA-ready with 9 color themes, memory-cleanup, vm-teardown, and hypr-doctor utilities.",
+      "tags": [
+        "Hyprland",
+        "Lua",
+        "Linux",
+        "Arch"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CodeCraftsmanRaj/hyprland-setup"
+        }
+      ]
+    },
+    {
+      "id": "ntro-forensics",
+      "title": "Cross-Platform Forensic Viewer",
+      "event": "NTRO · Research internship",
+      "description": "Internal desktop tooling to review recovered DVR video metadata and reconstruct incident timelines. The Flask pipeline supports three disk-image formats and an Electron viewer for Windows, Linux, and macOS.",
+      "tags": [
+        "Flask",
+        "Electron",
+        "H.264",
+        "Digital forensics"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "kalam-gandiva",
+      "role": "Founder & Freelance Engineer",
+      "company": "Gandiva Labs",
+      "period": "Sep 2026 – Present",
+      "focus": "EdTech, applied AI, and business software",
+      "headline": "Building exam-prep and business software",
+      "summary": "Founded Gandiva Labs to build Kalam, an entrance-exam practice platform, and Karobar, a customizable CRM and ERP workspace.",
+      "achievements": [
+        "Built exam-style mock tests, concept-level reports, and white-label CBT and OMR workflows for coaching centres.",
+        "Developed Gandiva AI for handwritten answer-sheet evaluation and shipped Karobar for the web and Android."
+      ],
+      "metrics": [
+        {
+          "value": "12",
+          "label": "Entrance exams covered"
+        },
+        {
+          "value": "4+",
+          "label": "Companies using Karobar internally"
+        }
+      ],
+      "links": [
+        {
+          "label": "Kalam",
+          "url": "https://kalam.gandivalabs.com/",
+          "kind": "site"
+        },
+        {
+          "label": "Karobar",
+          "url": "https://karobaar.gandivalabs.com/",
+          "kind": "site"
+        },
+        {
+          "label": "Karobar for Android",
+          "url": "https://play.google.com/store/apps/details?id=com.gandhiva.squareerp",
+          "kind": "site"
+        }
+      ]
+    },
+    {
+      "id": "barclays",
+      "role": "Technology Summer Intern",
+      "company": "Barclays",
+      "period": "Jun 2026 – Aug 2026",
+      "location": "Pune, Maharashtra",
+      "focus": "Banking APIs and developer tooling",
+      "headline": "Modernizing banking workflows and internal diagnostics",
+      "summary": "Replaced hard-coded customer-journey logic with configurable orchestration in Java and Spring Boot.",
+      "achievements": [
+        "Delivered two production REST APIs and a full-stack log analyzer covering 10+ debugging operations.",
+        "Earned a full-time return offer."
+      ],
+      "metrics": [
+        {
+          "value": "2",
+          "label": "Production APIs delivered"
+        },
+        {
+          "value": "40%",
+          "label": "Reduction in maintenance overhead"
+        }
+      ],
+      "links": [
+        {
+          "label": "Barclays",
+          "url": "https://home.barclays/",
+          "kind": "site"
+        }
+      ]
+    },
+    {
+      "id": "systems-plus",
+      "role": "GenAI Developer Intern",
+      "company": "Systems Plus",
+      "period": "Feb 2026 – Apr 2026",
+      "location": "Remote",
+      "focus": "Enterprise AI and document intelligence",
+      "headline": "Automating recruiting and document workflows with GenAI",
+      "summary": "Developed and deployed enterprise AI applications for document processing, résumé matching, and candidate shortlisting.",
+      "achievements": [
+        "Combined Python, Azure OpenAI, LangChain, vector search, and OCR to put the workflows into production.",
+        "Received a full-time offer at the end of the internship."
+      ],
+      "metrics": [
+        {
+          "value": "5+",
+          "label": "Production deployments"
+        },
+        {
+          "value": "60–80%",
+          "label": "Reduction in manual effort"
+        }
+      ],
+      "links": [
+        {
+          "label": "Systems Plus",
+          "url": "https://systems-plus.com/",
+          "kind": "site"
+        }
+      ]
+    },
+    {
+      "id": "ntro",
+      "role": "Research Intern",
+      "company": "National Technical Research Organisation (NTRO)",
+      "period": "Aug 2025 – Nov 2025",
+      "location": "New Delhi, Delhi",
+      "focus": "Digital forensics and desktop engineering",
+      "headline": "Building a cross-platform DVR evidence viewer",
+      "summary": "Built internal tooling for investigators to review recovered video metadata and reconstruct forensic timelines.",
+      "achievements": [
+        "Built a Flask pipeline with cached video streaming and on-demand H.264-to-MP4 conversion.",
+        "Packaged the viewer with Electron for Windows, Linux, and macOS."
+      ],
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Disk image formats"
+        },
+        {
+          "value": "3",
+          "label": "Desktop platforms"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "isro",
+      "role": "Tech Research Lead",
+      "company": "ISRO – Space Applications Centre",
+      "period": "Dec 2024 – Jul 2025",
+      "location": "Ahmedabad, Gujarat",
+      "focus": "Remote sensing and air-quality forecasting",
+      "headline": "Forecasting air quality from satellite and ground observations",
+      "summary": "Led technical work on STeFFuRNeT, an Attention-GRU model for nitrogen dioxide forecasting at ISRO’s Space Applications Centre.",
+      "achievements": [
+        "Fused satellite observations with ground measurements and encoded cyclical time patterns for 24–72-hour forecasts.",
+        "Packaged the Python workflows for offline use on RHEL."
+      ],
+      "metrics": [
+        {
+          "value": "0.990",
+          "label": "Forecast R²"
+        },
+        {
+          "value": "0.769 µg/m³",
+          "label": "NO₂ mean absolute error"
+        }
+      ],
+      "links": [
+        {
+          "label": "Space Applications Centre",
+          "url": "https://www.sac.gov.in/",
+          "kind": "site"
+        },
+        {
+          "label": "Internship recap on LinkedIn",
+          "url": "https://www.linkedin.com/posts/raj-mathuria-98a710283_isro-sac-isrointernship-activity-7461778554209525760-AVhm",
+          "kind": "linkedin"
+        }
+      ]
+    }
+  ]
+}

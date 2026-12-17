@@ -34,6 +34,23 @@ export const LeadershipPage: React.FC<LeadershipPageProps> = ({ mode, onWindowCl
                         </li>
                       ))}
                     </ul>
+                    {role.links && role.links.length > 0 && (
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '10px', fontFamily: 'var(--font-mono)', fontSize: '12px' }}>
+                        {role.links.map((l) => (
+                          <a
+                            key={l.url}
+                            href={l.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="crimson-text"
+                            style={{ textDecoration: 'underline', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
+                          >
+                            <span>{l.label}</span>
+                            <span className="material-symbols-outlined" style={{ fontSize: 14 }}>arrow_outward</span>
+                          </a>
+                        ))}
+                      </div>
+                    )}
                   </article>
                 ))}
               </div>

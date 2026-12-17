@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { OsMode, PageView, ThemeName } from './data/portfolioData';
 import { useDeviceDetection } from './hooks/useDeviceDetection';
 import { TopBar } from './components/TopBar';
@@ -133,14 +133,14 @@ export function App() {
     }
   });
 
-  const handleBootComplete = () => {
+  const handleBootComplete = useCallback(() => {
     try {
       sessionStorage.setItem('devos_booted', 'true');
     } catch {
       // ignore
     }
     setShowBootScreen(false);
-  };
+  }, []);
 
   // Mode change with smooth morphing transition
   const handleModeChange = (newMode: OsMode) => {

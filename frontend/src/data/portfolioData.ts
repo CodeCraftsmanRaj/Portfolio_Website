@@ -1,4 +1,5 @@
 import portfolioContent from './portfolioContent.json'
+import workContent from './workContent.json'
 
 export type OsMode = 'LINUX' | 'WIN' | 'MAC' | 'ANDROID' | 'IOS'
 export type ThemeName = 'workstation' | 'blue' | 'paper'
@@ -143,29 +144,31 @@ const legacyPersonalData = {
   shortName: 'Raj_Mathuria',
   rootUser: 'Raj',
   version: 'B.Tech / B.S. Data Science',
-  releaseTag: 'AI-ML-RESEARCHER',
-  role: 'AI/ML Engineer & Researcher',
-  headline: 'AI/ML ENGINEER & RESEARCHER',
-  subHeadline: 'Building research-driven AI systems across deep learning, computer vision, GenAI, and scientific machine learning.',
-  linuxHeadline: 'Researcher. Builder. Problem-solver.',
-  linuxSubHeadline: 'AI/ML Engineer and undergraduate researcher with 1.5+ years of experience building and deploying deep learning, computer vision, Generative AI, and scalable ML systems. I research difficult problems, build the systems myself, and push them toward real-world deployment.',
+  releaseTag: 'AI-ML-SYSTEMS',
+  role: 'AI/ML & Systems Engineer',
+  headline: 'AI/ML & SYSTEMS ENGINEER',
+  subHeadline: 'Building research-driven AI systems across deep learning, computer vision, GenAI, and distributed ML engineering.',
+  linuxHeadline: 'Researcher. Builder. Founder.',
+  linuxSubHeadline: 'AI/ML & Systems Engineer, undergraduate researcher, and founder of Gandiva Labs with 1.5+ years of experience shipping deep learning, computer vision, Generative AI, and distributed GPU/Linux systems from research to production.',
   location: 'Mumbai, Maharashtra, India',
   timezone: 'IST / UTC+5:30',
   uptime: '1.5+ Years Professional & Research Experience',
   availability: 'ONLINE',
-  currentFocus: 'Research-driven AI/ML systems and real-world deployment',
+  currentFocus: 'Kalam & Karobar (Gandiva Labs) · Research-to-production AI',
+  orcid: '0009-0007-7292-0817',
+  orcidUrl: 'https://orcid.org/0009-0007-7292-0817',
   bioDropCap: 'A',
-  bioLead: 'I am Raj Mathuria, an AI/ML Engineer and Researcher building intelligent systems that bridge research and real-world applications. My work spans deep learning, computer vision, Generative AI, scientific machine learning, and scalable ML systems.',
-  bioParagraph2: 'I have conducted research at ISRO\'s Space Applications Centre on satellite-ground data fusion and deep-learning-based air-quality forecasting, alongside research published across Elsevier, Springer, and IEEE venues, including a NASA-ISRO collaboration.',
-  bioParagraph3: 'Alongside research, I have worked at Barclays and Systems Plus on production backend and AI systems, and led a nationally winning Smart India Hackathon project among 87,000 teams.',
-  primaryStack: ['Python', 'PyTorch', 'TensorFlow', 'Computer Vision', 'RAG', 'Spring Boot', 'Azure'],
+  bioLead: 'n AI/ML & Systems Engineer and undergraduate researcher building intelligent systems that bridge scientific ML and production engineering across deep learning, computer vision, Generative AI, and distributed Linux/GPU infrastructure.',
+  bioParagraph2: 'I led technical research at ISRO\'s Space Applications Centre on satellite-ground data fusion and deep-learning air-quality forecasting (STeFFuRNeT), and worked on air-gapped digital forensics and multi-GPU workflows at NTRO, alongside peer-reviewed research published in Elsevier Atmospheric Pollution Research (with NASA Goddard and ISRO), accepted at IEEE FMLDS 2026, and in press at Springer JISRS.',
+  bioParagraph3: 'Alongside research, I engineered production backend microservices at Barclays (earning a full-time return offer) and enterprise GenAI pipelines at Systems Plus (earning a full-time offer), founded Gandiva Labs to build Kalam & Gandiva AI and Karobar ERP/CRM, and led Smart India Hackathon 2024 Team Apex 0110 to a win for problem statement SIH1683.',
+  primaryStack: ['Python', 'PyTorch DDP', 'Java / Spring Boot', 'C++', 'TypeScript / React', 'Hybrid RAG', 'Docker'],
   coreDisciplines: [
     'Deep Learning & Computer Vision',
-    'Spatio-temporal Modeling',
-    'RAG & Generative AI',
-    'Distributed Training & Optimization',
-    'Production ML Systems',
-    'Research-to-deployment engineering',
+    'Spatio-temporal & Scientific ML',
+    'Generative AI, Hybrid RAG & Agents',
+    'Distributed CUDA / DDP Training',
+    'Production APIs & MLOps',
+    'Research-to-Deployment Engineering',
   ],
 }
 
@@ -179,10 +182,10 @@ export interface SkillProgress {
 }
 
 export const coreLanguages: SkillProgress[] = [
-  { name: 'Python', version: 'ML / APIs / Research', percentage: 95, category: 'core' },
-  { name: 'C++ / C / Java', version: 'Systems / Spring Boot', percentage: 82, category: 'core' },
-  { name: 'SQL', version: 'MySQL / Data', percentage: 78, category: 'core' },
-  { name: 'HTML / CSS / JavaScript', version: 'UI / Electron', percentage: 72, category: 'core' },
+  { name: 'Python', version: 'PyTorch / FastAPI / Research', percentage: 95, category: 'core' },
+  { name: 'C++ / C / Java', version: 'Systems / Spring Boot / Forensics', percentage: 85, category: 'core' },
+  { name: 'TypeScript / JavaScript', version: 'React / Three.js / Next.js', percentage: 82, category: 'core' },
+  { name: 'SQL', version: 'PostgreSQL / pgvector / MySQL', percentage: 78, category: 'core' },
 ]
 
 export interface FrameworkGroup {
@@ -194,147 +197,78 @@ export interface FrameworkGroup {
 
 export const frameworkGroups: FrameworkGroup[] = [
   {
-    title: 'ML & AI',
+    title: 'ML & Deep Learning',
     icon: 'hub',
-    subtitle: 'PyTorch, TensorFlow, Keras, Scikit-learn, Computer Vision, NLP, LLMs',
+    subtitle: 'PyTorch, TensorFlow, CUDA / NCCL / DDP, UNet3D, Transformers, LightGBM, Computer Vision',
     tags: ['DEEP LEARNING', 'COMPUTER VISION'],
   },
   {
-    title: 'Generative AI',
+    title: 'Generative AI & Agents',
     icon: 'dns',
-    subtitle: 'Azure OpenAI, LangChain, RAG, Azure AI Search, XAI, OCR, enterprise automation',
-    tags: ['RAG', 'AZURE'],
+    subtitle: 'Azure OpenAI, LangChain, Hybrid RAG, Ollama, Docling, OCR, Multi-Agent Systems',
+    tags: ['HYBRID RAG', 'AGENTS'],
   },
   {
     title: 'Scientific ML & Data',
     icon: 'brush',
-    subtitle: 'Spatio-temporal modeling, remote sensing, satellite data, data fusion, forecasting',
+    subtitle: 'Spatio-temporal modeling, satellite-ground fusion, remote sensing, NetCDF4, N-BEATS',
     tags: ['SATELLITE DATA', 'TIME SERIES'],
   },
   {
     title: 'Systems & Deployment',
     icon: 'cloud_sync',
-    subtitle: 'Distributed training, DDP, OpenCV, Hugging Face, Docker, MLflow, Azure',
+    subtitle: 'FastAPI, Flask, Spring Boot, Electron, Docker Compose, Jenkins, Prometheus & Grafana, Azure',
     tags: ['DISTRIBUTED TRAINING', 'PRODUCTION ML'],
   },
 ]
 
 export const buildTools = [
-  'PyTorch Distributed Data Parallel',
-  'Azure OpenAI & LangChain',
-  'OpenCV & Hugging Face',
-  'Docker & Azure deployment',
-  'Flask & Spring Boot APIs',
-  'MySQL, xarray & vector search',
-  'MLflow, Jupyter & FFmpeg',
-  'OCR, H.264 & digital forensics',
-  'Git / GitHub Workflow',
+  'PyTorch DDP & CUDA / NCCL',
+  'Azure OpenAI, LangChain & Hybrid RAG',
+  'FastAPI, Flask & Spring Boot APIs',
+  'Docker Compose, Jenkins & SonarQube',
+  'PostgreSQL / pgvector, xarray & NetCDF4',
+  'Prometheus, Grafana & MLflow',
+  'Electron, React & TypeScript',
+  'Ollama (Local LLM) & Hugging Face',
+  'Git / GitHub & Linux (RHEL / Arch)',
 ]
+
+export interface ProjectLink {
+  label: string
+  url: string
+  kind?: string
+}
 
 export interface ProjectItem {
   id: string
-  filename: string
   title: string
-  lastModified?: string
+  event?: string
   description: string
   tags: string[]
-  codeSnippet?: string
-  hasRenderPreview?: boolean
-  isFeatured?: boolean
-  link?: string
+  live?: string
+  links?: ProjectLink[]
+  preview?: { image: string; alt: string; caption: string }
+  workflow?: Array<{ label: string; components: string[] }>
 }
 
-export const projectsList: ProjectItem[] = [
-  {
-    id: 'sih-deepfake',
-    filename: 'deepfake_detection.py',
-    title: 'Smart India Hackathon Winner',
-    lastModified: 'Jan 2025',
-    description: 'Led a six-person team building a real-time deepfake detection system with computer vision and AI/ML. Refined CNN training with DDP, reaching 98% accuracy and winning first place nationally among 87,000 teams.',
-    tags: ['Python', 'CNN', 'DDP', 'Computer Vision'],
-    isFeatured: true,
-  },
-  {
-    id: 'radarcast-net',
-    filename: 'radarcast_net.py',
-    title: 'RadarCast-Net',
-    description: 'Built deep-learning precipitation nowcasting with optical flow, Kalman filtering, and CNN-LSTM architectures, achieving 90.82% prediction accuracy and 9.18% error.',
-    tags: ['CNN-LSTM', 'Python', 'Forecasting'],
-  },
-  {
-    id: 'kisanverse',
-    filename: 'kisanverse_rag.py',
-    title: 'KisanVerse',
-    description: 'AI-driven agricultural platform for crop planning and market access, combining ResNet50 soil classification at 94.34%, plant disease detection at 99.44%, RAG, and voice interaction.',
-    tags: ['ResNet50', 'RAG', 'CNN', 'Voice AI'],
-  },
-  {
-    id: 'ntro-forensics',
-    filename: 'forensic_viewer.py',
-    title: 'Cross-platform Forensic Viewer',
-    description: 'Decoded two proprietary Hikvision filesystem structures, then built a Flask pipeline for three disk formats with real-time H.264 to MP4 conversion and cached streaming.',
-    tags: ['Flask', 'Electron', 'Forensics'],
-    isFeatured: true,
-  },
-]
+export const projectsList: ProjectItem[] = workContent.projects
 
 export interface ExperienceItem {
   id: string
   role: string
   company: string
   period: string
-  isActive?: boolean
+  location?: string
+  focus: string
+  headline: string
+  summary: string
   achievements: string[]
+  metrics: Array<{ value: string; label: string }>
+  links: ProjectLink[]
 }
 
-export const experienceList: ExperienceItem[] = [
-  {
-    id: 'role-1',
-    role: 'Technology Summer Intern',
-    company: '@Barclays',
-    period: 'Jun 2026 - Aug 2026',
-    isActive: true,
-    achievements: [
-      'Modernized backend workflows with configurable orchestration, reducing maintenance overhead by 40%.',
-      'Replaced hard-coded customer journey logic with a configurable orchestration framework.',
-      'Delivered two production REST APIs and an internal full-stack log analyzer supporting more than ten debugging operations.',
-      'Merged two APIs into production, received engineering recognition, and earned a full-time return offer.',
-    ],
-  },
-  {
-    id: 'role-2',
-    role: 'GenAI Developer Intern',
-    company: '@Systems_Plus',
-    period: 'Feb 2026 - Apr 2026',
-    achievements: [
-      'Architected scalable AI systems for recruitment and document intelligence across four or more business domains.',
-      'Constructed three or more enterprise AI systems using Azure OpenAI, LangChain, RAG, vector search, OCR, and Python.',
-      'Deployed five or more production-ready AI solutions, improving process efficiency by 35% and reducing manual effort by 60-80%.',
-    ],
-  },
-  {
-    id: 'role-3',
-    role: 'Tech Research Lead',
-    company: '@ISRO_SAC',
-    period: 'Dec 2024 - Jul 2025',
-    achievements: [
-      'Innovated STeFFuRNeT, an Attention-GRU model for satellite-ground air-quality forecasting with R2 = 0.990.',
-      'Engineered a spatio-temporal fusion pipeline with cyclic encoding for accurate 24-72 hour forecast windows.',
-      'Achieved MAE = 0.769 micrograms/m3 for NO2 prediction.',
-    ],
-  },
-  {
-    id: 'role-4',
-    role: 'Research Intern',
-    company: '@NTRO_Intelligence_HQ',
-    period: 'Aug 2025 - Nov 2025',
-    achievements: [
-      'Worked on digital-forensics tooling, filesystem analysis, indexed video metadata, and forensic timeline reconstruction.',
-      'Built video-processing infrastructure with Flask, H.264 to MP4 conversion, cached streaming, and multiple disk-image formats.',
-      'Packaged a high-level forensic viewer for Windows, Linux, and macOS using Electron.',
-    ],
-  },
-]
+export const experienceList: ExperienceItem[] = workContent.experience
 
 export interface LeadershipRole {
   role: string
@@ -342,28 +276,65 @@ export interface LeadershipRole {
   period: string
   description: string
   bullets: string[]
+  links?: ProjectLink[]
 }
 
 export const leadershipRoles: LeadershipRole[] = [
   {
-    role: 'Team Lead & GenAI Developer',
-    organization: 'Smart India Hackathon | Winner | 2024 - 2025',
-    period: 'Sep 2024 - Jan 2025',
-    description: 'Led a six-person team that won first place nationally among 87,000 teams with a real-time deepfake detection system.',
+    role: 'Team Lead & GenAI Developer (Team Apex 0110)',
+    organization: 'Smart India Hackathon | National Winner | 2024',
+    period: 'Sep 2024 - Dec 2024',
+    description: 'Led a six-person team (Team Apex 0110, SPIT Mumbai) that won problem statement SIH1683 (NTRO, IIT Guwahati nodal center) with Drishtiksha real-time deepfake detection.',
     bullets: [
-      'Achieved 98% deepfake detection accuracy with computer vision and AI/ML.',
-      'Used distributed data parallel training to cut model training time by 50%.',
-      'Improved runtime efficiency by 30%.',
+      'Achieved 98% visual deepfake detection and 98.6% audio anomaly accuracy across multimodal forensics pipelines.',
+      'Used PyTorch Distributed Data Parallel (DDP) training to cut model training time by 50%.',
+      'Improved runtime efficiency by 30% across microservice inference workers.',
+    ],
+    links: [
+      { label: 'SIH Official Result', url: 'https://www.sih.gov.in/sih2024/sih2024-grand-finale-result' },
+      { label: 'Team announcement on LinkedIn', url: 'https://www.linkedin.com/posts/vir-bhalani-vcb72_sih2024-smartindiahackathon-deepfakedetection-activity-7276148715927539712-y1QN' },
+      { label: 'Drishtiksha Repo', url: 'https://github.com/CodeCraftsmanRaj/Drishtiksha' },
+    ],
+  },
+  {
+    role: 'Team Leader (Team Spriha)',
+    organization: 'AAS CanSat 2025 | SPIT Astrophysics Club',
+    period: '2024 - 2025',
+    description: 'Led Team Spriha in aerospace flight telemetry, serial RF packet decoding, and ground-station software engineering for the international CanSat competition.',
+    bullets: [
+      'Placed 10th globally at the preliminary design review.',
+      'Architected real-time telemetry validation and mission-control ground station interfaces.',
+    ],
+    links: [
+      { label: 'Team Spriha Site', url: 'https://team-spriha.netlify.app/' },
     ],
   },
   {
     role: 'Team Lead, AI/ML & Backend Developer',
-    organization: 'RadarCast-Net | ISRO-BAH Hackathon | 2024',
+    organization: 'RadarCast-Net | ISRO-BAH Hackathon Finalist | 2024',
     period: 'Jun 2024 - Aug 2024',
-    description: 'Developed a deep-learning precipitation nowcasting system using optical flow, Kalman filtering, and CNN-LSTM models.',
+    description: 'Developed a deep-learning precipitation nowcasting system on C-band Doppler Weather Radar NetCDF data using optical flow, Kalman filtering, and CNN-LSTM models.',
     bullets: [
       'Achieved 90.82% prediction accuracy and 9.18% error.',
       'Designed a Python visualization interface for real-time radar forecasting.',
+    ],
+    links: [
+      { label: 'ISRO-BAH Repo', url: 'https://github.com/CodeCraftsmanRaj/ISRO-BAH-Final' },
+    ],
+  },
+  {
+    role: 'Team Lead & Fullstack AI Developer',
+    organization: 'KisanVerse | Meta & The/Nudge AI Challenge Top 10 | 2025',
+    period: 'Mar 2025 - Jul 2025',
+    description: 'Built an end-to-end multilingual agricultural intelligence platform recognized in the Top 10 of the Meta & The/Nudge India AI Challenge.',
+    bullets: [
+      'Integrated ResNet50 soil classification (94.34%), CNN plant disease detection (99.44%), and N-BEATS price prediction (92.48%).',
+      'Engineered hybrid RAG advisory pipelines with Ollama LLM and voice interaction.',
+    ],
+    links: [
+      { label: 'TheNudge Repo', url: 'https://github.com/CodeCraftsmanRaj/TheNudge' },
+      { label: 'Demo Video', url: 'https://www.youtube.com/watch?v=fjNl10d3sgE' },
+      { label: 'Finale recap on LinkedIn', url: 'https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7360366718591844352/' },
     ],
   },
 ]
@@ -395,28 +366,58 @@ export const extracurricularCards: ExtracurricularCard[] = [
 
 export const socialLinks = [
   {
-    label: 'Github Repository',
+    label: 'GitHub Repository',
     protocol: 'git clone',
-    target: 'contact://github/CodeCraftsmanRaj',
+    target: 'github.com/CodeCraftsmanRaj',
     url: 'https://github.com/CodeCraftsmanRaj',
   },
   {
     label: 'Professional Network',
-    protocol: 'ssh -p 22',
-    target: 'linkedin@raj-mathuria-98a710283',
-    url: 'https://www.linkedin.com/in/raj-mathuria-98a710283/',
+    protocol: 'open',
+    target: 'linkedin.com/in/rajmathuria',
+    url: 'https://www.linkedin.com/in/rajmathuria/',
   },
   {
-    label: 'Micro-broadcasts',
+    label: 'ORCID Research Profile',
     protocol: 'curl',
-    target: 'mailto:rajmathuria79@gmail.com',
+    target: 'orcid.org/0009-0007-7292-0817',
+    url: 'https://orcid.org/0009-0007-7292-0817',
+  },
+  {
+    label: 'Semantic Scholar',
+    protocol: 'open',
+    target: 'semanticscholar.org/author/2437549572',
+    url: 'https://www.semanticscholar.org/author/2437549572',
+  },
+  {
+    label: 'AWS Builder Center',
+    protocol: 'open',
+    target: 'builder.aws.com/@rajworks090905',
+    url: 'https://builder.aws.com/community/@rajworks090905',
+  },
+  {
+    label: 'Kaggle Profile',
+    protocol: 'open',
+    target: 'kaggle.com/rajmathuria',
+    url: 'https://www.kaggle.com/rajmathuria',
+  },
+  {
+    label: 'Direct Email',
+    protocol: 'mailto',
+    target: 'rajmathuria79@gmail.com',
     url: 'mailto:rajmathuria79@gmail.com',
   },
   {
-    label: 'Encrypted Mailbox',
-    protocol: 'gpg --recv',
+    label: 'Phone / Direct Line',
+    protocol: 'tel',
     target: '+91 8104882231',
     url: 'tel:+918104882231',
+  },
+  {
+    label: 'YouTube Demos',
+    protocol: 'open',
+    target: 'youtube/@RajMathuria',
+    url: 'https://www.youtube.com/channel/UCe_rdRG8fpOV7MP5I2B7gfA',
   },
 ]
 
@@ -437,35 +438,51 @@ export const education = [
   },
 ]
 
-export const publications = [
+export interface PublicationItem {
+  venue: string
+  title: string
+  detail: string
+  status: string
+  link?: string
+  linkLabel?: string
+}
+
+export const publications: PublicationItem[] = [
   {
-    venue: 'Elsevier / Atmospheric Pollution Research',
-    title: 'Deep Learning for Urban Air Quality: Downscaling Satellite Nitrogen Dioxide with Ground Observations over Delhi, India',
-    detail: 'NASA Goddard Space Flight Center + ISRO collaboration',
-    status: 'Published',
+    venue: 'Elsevier · Atmospheric Pollution Research',
+    title: 'Deep-learning for urban air quality: Downscaling satellite nitrogen dioxide with ground observations over Delhi, India',
+    detail: 'Vol. 17, Issue 8, Article 103070 (online May 2026 / print Aug 2026) · NASA Goddard + ISRO SAC · Authors: Bipasha Paul Shukla, Raj Kalpesh Mathuria, Krishna Thoria, Mehul R. Pandya, Pawan Gupta',
+    status: 'Published · DOI 10.1016/j.apr.2026.103070',
+    link: 'https://doi.org/10.1016/j.apr.2026.103070',
+    linkLabel: 'doi.org/10.1016/j.apr.2026.103070',
   },
   {
-    venue: 'IEEE FMLDS 2026 / Kobe, Japan',
-    title: 'An Explainable AI-Based Intrusion Detection System for Cybersecurity Using Transformer Encoders and LightGBM Ensemble',
-    detail: 'Explainable AI, cybersecurity, Transformer encoders, and LightGBM',
-    status: 'Accepted',
+    venue: 'IEEE · FMLDS 2026, Kobe, Japan',
+    title: 'From Detection to Explanation: An Explainable System using Transformer Encoders and LightGBM for Intrusion Detection',
+    detail: 'Paper ID FMLDS2026-163 · 23 Nov 2026 · Online Session W1B (Cyber Security) · Authors: Raj Mathuria, Meet Mehta, Krishna Thoria, Alifaraz Lakhani, Vishwas Shukla',
+    status: 'Accepted · Listed in conference program',
+    link: 'https://fmlds.org/2026/FMLDS2026-schedule.php',
+    linkLabel: 'FMLDS 2026 Schedule',
   },
   {
-    venue: 'Springer Journal',
-    title: 'Publication details to be confirmed',
-    detail: 'Title, journal, authors, status, and DOI intentionally pending confirmation',
-    status: 'Placeholder',
+    venue: 'Springer · Journal of the Indian Society of Remote Sensing',
+    title: 'Evaluation of Spatial Interpolation Methods for OMI NO₂ Data over Delhi',
+    detail: 'Authors: Nita H. Shah, Krishna Thoria, Raj Kalpesh Mathuria, Bipasha Paul Shukla · Ordinary Kriging achieved lowest NMAE (0.310) & NRMSE (0.404); Linear TIN top R (0.331)',
+    status: 'Proofread · In Press',
   },
 ]
 
 export const achievements = [
-  'Smart India Hackathon winner: 1st place nationally among 87,000 teams',
-  'Google Developer Student Club Code Red Hackathon winner',
-  'ISRO / NRSC BAH Hackathon finalist with RadarCast-Net',
-  'KisanVerse recognized in Meta + The Nudge India Top 10',
-  'Full-time return offer from Barclays',
-  'Full-time offer from Systems Plus',
-  'Selected education and academic activities supported by multiple external organisations',
+  'Smart India Hackathon 2024 Winner: Winner of problem statement SIH1683 (Team Apex 0110, NTRO)',
+  'Amazon ML Challenge 2026: 59th on the public leaderboard (Team Amazites, macro F0.5 0.990285)',
+  'AAS CanSat 2025: Team Spriha placed 10th globally at the preliminary design review',
+  'ISRO / NRSC BAH Hackathon Finalist with RadarCast-Net',
+  'Meta & The/Nudge AI Challenge Top 10 with KisanVerse',
+  'Adobe University Hackathon 2026 Round 3 (Brand AI Readiness Audit)',
+  'Code Red Hackathon second runner-up (Google Developer Student Club, SPIT)',
+  'Full-time return offer from Barclays & full-time offer from Systems Plus',
+  'Research published in Atmospheric Pollution Research, with additional papers accepted by FMLDS and in press at Springer',
+  'Open-source PR merged in ShisatoYano/AutonomousVehicleControlBeginnersGuide#476',
 ]
 
 export const beyondTheCode = [

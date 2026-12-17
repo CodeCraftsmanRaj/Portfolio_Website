@@ -38,8 +38,8 @@ export const SkillsPage: React.FC<SkillsPageProps> = ({ mode, onWindowClose }) =
               </div>
               <div data-reveal className="runtime-environment">
                 <span className="runtime-label">Runtime Environment</span>
-                <div>Node.js v20.x / Python 3.12</div>
-                <div>Docker 25.0 (rootless) / Kubernetes / Helm</div>
+                <div>Python 3.12+ / Node.js v20.x / Java 17+</div>
+                <div>Docker Compose / PyTorch DDP / Linux (RHEL &amp; Arch)</div>
               </div>
             </div>
 

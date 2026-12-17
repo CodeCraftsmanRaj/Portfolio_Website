@@ -54,16 +54,21 @@ export const BootScreen: React.FC<BootScreenProps> = ({ mode, onComplete }) => {
   useEffect(() => {
     if (mode === 'LINUX') {
       let currentIdx = 0;
+      let completion: ReturnType<typeof setTimeout> | undefined;
       const interval = setInterval(() => {
         if (currentIdx < fullLinuxLog.length) {
-          setLinuxLines((prev) => [...prev, fullLinuxLog[currentIdx]]);
+          const line = fullLinuxLog[currentIdx];
           currentIdx++;
+          setLinuxLines((prev) => [...prev, line]);
         } else {
           clearInterval(interval);
-          setTimeout(onComplete, 400);
+          completion = setTimeout(onComplete, 400);
         }
       }, 220);
-      return () => clearInterval(interval);
+      return () => {
+        clearInterval(interval);
+        clearTimeout(completion);
+      };
     }
   }, [mode, onComplete]);
 

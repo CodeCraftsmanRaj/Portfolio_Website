@@ -65,16 +65,16 @@ export const HomePage: React.FC<HomePageProps> = ({
                   onClick={() => onViewChange('projects')}
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
-                    <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '20px', fontWeight: 600 }}>Smart India Hackathon Winner</h3>
+                    <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '20px', fontWeight: 600 }}>Drishtiksha — Smart India Hackathon 2024 Winner</h3>
                     <span className="material-symbols-outlined crimson-text">arrow_outward</span>
                   </div>
                   <p style={{ fontFamily: 'var(--font-serif)', fontSize: '14px', color: 'var(--on-surface-variant)', marginBottom: '14px' }}>
-                    A real-time deepfake detection system that reached 98% accuracy and won first place nationally among 87,000 teams.
+                    Led Team Apex 0110 to a win on problem statement SIH1683 under NTRO with a microservice deepfake forensics suite (98% visual / 98.6% audio accuracy, PyTorch DDP).
                   </p>
-                  <div style={{ display: 'flex', gap: '8px' }}>
-                    <span className="tag-badge active-tag">Python</span>
-                    <span className="tag-badge">CNN</span>
-                    <span className="tag-badge">DDP</span>
+                  <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                    <span className="tag-badge active-tag">PyTorch DDP</span>
+                    <span className="tag-badge">FastAPI</span>
+                    <span className="tag-badge">Forensics AI</span>
                   </div>
                 </div>
 
@@ -82,8 +82,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <h4 style={{ fontFamily: 'var(--font-serif)', fontSize: '16px', marginBottom: '8px' }}>System Stats</h4>
                   <div style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: 'var(--on-surface-variant)', lineHeight: 1.7 }}>
                     <div>Experience: 1.5+ years</div>
-                    <div>Research: ISRO SAC</div>
-                    <div>Focus: AI/ML systems</div>
+                    <div>Research: ISRO SAC · NTRO · 3 Papers</div>
+                    <div>Focus: Kalam &amp; Karobar (Gandiva Labs)</div>
                   </div>
                 </div>
 
@@ -136,10 +136,10 @@ export const HomePage: React.FC<HomePageProps> = ({
                   Technologies
                 </h4>
                 <ul style={{ listStyle: 'none', fontFamily: 'var(--font-mono)', fontSize: '13px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                  <li><span className="crimson-text" style={{ marginRight: 6 }}>&gt;</span> Deep Learning & Computer Vision</li>
-                  <li><span className="crimson-text" style={{ marginRight: 6 }}>&gt;</span> Generative AI, LLMs & RAG</li>
-                  <li><span className="crimson-text" style={{ marginRight: 6 }}>&gt;</span> Scientific ML & Satellite Data</li>
-                  <li><span className="crimson-text" style={{ marginRight: 6 }}>&gt;</span> Production APIs & Azure</li>
+                  <li><span className="crimson-text" style={{ marginRight: 6 }}>&gt;</span> Deep Learning &amp; Computer Vision</li>
+                  <li><span className="crimson-text" style={{ marginRight: 6 }}>&gt;</span> Generative AI, Hybrid RAG &amp; Agents</li>
+                  <li><span className="crimson-text" style={{ marginRight: 6 }}>&gt;</span> Scientific ML &amp; Satellite Data</li>
+                  <li><span className="crimson-text" style={{ marginRight: 6 }}>&gt;</span> Production APIs, CUDA &amp; Linux</li>
                 </ul>
               </div>
 
@@ -169,7 +169,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div style={{ gridColumn: 'span 7', display: 'flex', flexDirection: 'column', gap: '24px' }}>
               <div data-reveal="left" style={{ borderBottom: '4px solid var(--primary)', paddingBottom: '16px' }}>
                 <h1 className="hero-main-heading" style={{ marginBottom: '8px' }}>
-                  AI/ML ENGINEER <br />&amp; RESEARCHER
+                  AI/ML &amp; SYSTEMS <br />ENGINEER
                 </h1>
                 <p style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: '18px', color: 'var(--on-surface-variant)' }}>
                   {personalData.subHeadline}
@@ -182,10 +182,10 @@ export const HomePage: React.FC<HomePageProps> = ({
                     Core Competencies
                   </h3>
                   <ul style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', listStylePosition: 'inside', lineHeight: 1.8 }}>
-                    <li>Full-Stack Development</li>
-                    <li>System Architecture</li>
-                    <li>Cloud Deployment</li>
-                    <li>Performance Optimization</li>
+                    <li>Deep Learning &amp; Vision</li>
+                    <li>Generative AI &amp; Hybrid RAG</li>
+                    <li>Scientific ML &amp; Satellites</li>
+                    <li>Distributed GPU &amp; Backend</li>
                   </ul>
                 </div>
 
@@ -194,7 +194,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     Recent Deployments
                   </h3>
                   <p style={{ fontFamily: 'var(--font-serif)', fontSize: '13px', color: 'var(--on-surface-variant)', lineHeight: 1.6 }}>
-                    Built 5+ production AI solutions at Systems Plus, reducing manual effort by 60-80%.
+                    Founded Gandiva Labs (Kalam &amp; Karobar) after shipping production systems at Barclays, Systems Plus, NTRO, and ISRO SAC.
                   </p>
                 </div>
               </div>
@@ -243,12 +243,12 @@ export const HomePage: React.FC<HomePageProps> = ({
                     <b>1.5+ years</b>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span>Production AI:</span>
-                    <b>5+ systems</b>
+                    <span>Publications:</span>
+                    <b>3 (Elsevier · IEEE · Springer)</b>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                     <span>Research:</span>
-                    <b className="crimson-text">ISRO / NASA</b>
+                    <b className="crimson-text">ISRO SAC / NTRO</b>
                   </div>
                 </div>
               </div>
@@ -259,12 +259,12 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </h4>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', fontFamily: 'var(--font-mono)', fontSize: '11px' }}>
                   <div style={{ borderBottom: '1px solid var(--outline-variant)', paddingBottom: '6px' }}>
-                    <span className="crimson-text" style={{ display: 'block', fontSize: '10px' }}>2026-08-20</span>
-                    <span style={{ fontFamily: 'var(--font-serif)', fontSize: '13px' }}>Built production AI systems with Azure OpenAI and RAG.</span>
+                    <span className="crimson-text" style={{ display: 'block', fontSize: '10px' }}>2026-11</span>
+                    <span style={{ fontFamily: 'var(--font-serif)', fontSize: '13px' }}>IEEE FMLDS 2026 paper accepted &amp; Kalam is available from Gandiva Labs.</span>
                   </div>
                   <div>
-                    <span className="crimson-text" style={{ display: 'block', fontSize: '10px' }}>2026-08-14</span>
-                    <span style={{ fontFamily: 'var(--font-serif)', fontSize: '13px' }}>Led satellite-ground data fusion research at ISRO.</span>
+                    <span className="crimson-text" style={{ display: 'block', fontSize: '10px' }}>2026-08</span>
+                    <span style={{ fontFamily: 'var(--font-serif)', fontSize: '13px' }}>Published Elsevier APR paper (DOI 10.1016/j.apr.2026.103070) &amp; Barclays return offer.</span>
                   </div>
                 </div>
               </div>
@@ -287,7 +287,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           />
           <div className="hero-schematic-caption">
             <span>DEVELOPER OS INTERFACE // SCHEMATIC</span>
-            <span>REV. 1987-STABLE</span>
+            <span>REV. 2026-STABLE</span>
           </div>
         </div>
 
