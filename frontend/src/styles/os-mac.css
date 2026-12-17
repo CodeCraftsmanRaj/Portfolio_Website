@@ -174,3 +174,13 @@
   .mode-mac .sidebar-nav-list { gap: 4px; }
   .mode-mac .sidebar-nav-item { width: 38px; height: 38px; }
 }
+
+/* The dock never shows a scrollbar; it scrolls by touch or trackpad if it ever overflows. */
+.mode-mac .sidebar-litho,
+.mode-mac .sidebar-nav-list {
+  scrollbar-width: none;
+}
+.mode-mac .sidebar-litho::-webkit-scrollbar,
+.mode-mac .sidebar-nav-list::-webkit-scrollbar {
+  display: none;
+}

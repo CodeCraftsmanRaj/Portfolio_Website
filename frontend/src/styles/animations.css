@@ -219,7 +219,7 @@
 .activities-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(11, 14, 23, 0.72);
+  background: rgba(12, 12, 12, 0.72);
   backdrop-filter: blur(8px);
   z-index: 99;
   display: flex;
@@ -413,7 +413,7 @@
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto;
   gap: 8px;
-  border: 1px solid rgba(201, 166, 255, 0.22);
+  border: 1px solid rgba(236, 232, 224, 0.16);
   opacity: 0.28;
   filter: grayscale(1) contrast(1.15);
   pointer-events: none;
@@ -436,7 +436,7 @@
   max-height: 30vh;
   margin: 0;
   overflow: hidden;
-  color: var(--on-surface, #f3edf9);
+  color: var(--on-surface, #ece8e0);
   font-family: var(--font-mono, monospace);
   font-size: 2px;
   line-height: 0.95;
@@ -445,7 +445,7 @@
 
 .boot-ascii-panel span {
   padding: 0 8px 6px;
-  color: var(--on-surface-variant, #b0a8c1);
+  color: var(--on-surface-variant, #a9a59d);
   font-family: var(--font-mono, monospace);
   font-size: 10px;
 }
@@ -492,7 +492,7 @@
 
 .hover-lift:hover {
   transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(5, 3, 14, 0.35);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
 }
 
 /* Press Feedback */
